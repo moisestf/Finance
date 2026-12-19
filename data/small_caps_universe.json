@@ -4,45 +4,21 @@
   "count": 500,
   "holdings": [
     {
-      "ticker": "TAP",
-      "name": "Molson Coors Beverage Company",
-      "market_value": 6998951424,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TTAN",
-      "name": "ServiceTitan, Inc.",
-      "market_value": 6997665280,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LW",
-      "name": "Lamb Weston Holdings, Inc.",
-      "market_value": 6982713344,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VFS",
-      "name": "VinFast Auto Ltd.",
-      "market_value": 6971817472,
-      "weight_pct": null
-    },
-    {
       "ticker": "TRNO",
       "name": "Terreno Realty Corporation",
-      "market_value": 6957959168,
+      "market_value": 6993077760,
       "weight_pct": null
     },
     {
       "ticker": "STAG",
       "name": "STAG Industrial, Inc.",
-      "market_value": 7085490176,
+      "market_value": 7126811648,
       "weight_pct": null
     },
     {
-      "ticker": "CVLT",
-      "name": "Commvault Systems, Inc.",
-      "market_value": 6926501888,
+      "ticker": "AVAV",
+      "name": "AeroVironment, Inc.",
+      "market_value": 6978792960,
       "weight_pct": null
     },
     {
@@ -52,69 +28,231 @@
       "weight_pct": null
     },
     {
-      "ticker": "CYTK",
-      "name": "Cytokinetics, Incorporated",
-      "market_value": 6915017728,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CBSH",
-      "name": "Commerce Bancshares, Inc.",
-      "market_value": 6911503872,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AXS",
-      "name": "AXIS Capital Holdings Limited",
-      "market_value": 6910515712,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AUR",
-      "name": "Aurora Innovation, Inc.",
-      "market_value": 6909932032,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ESE",
-      "name": "ESCO Technologies Inc.",
-      "market_value": 6906635776,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HR",
-      "name": "Healthcare Realty Trust Incorporated",
-      "market_value": 7080442368,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AVAV",
-      "name": "AeroVironment, Inc.",
-      "market_value": 6902059008,
-      "weight_pct": null
-    },
-    {
-      "ticker": "UGI",
-      "name": "UGI Corporation",
-      "market_value": 6876535296,
-      "weight_pct": null
-    },
-    {
       "ticker": "VNO",
       "name": "Vornado Realty Trust",
-      "market_value": 7447856640,
+      "market_value": 7537466880,
+      "weight_pct": null
+    },
+    {
+      "ticker": "IDCC",
+      "name": "InterDigital, Inc.",
+      "market_value": 6909337600,
+      "weight_pct": null
+    },
+    {
+      "ticker": "XMTR",
+      "name": "Xometry, Inc.",
+      "market_value": 6908480000,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CGON",
+      "name": "CG Oncology, Inc.",
+      "market_value": 6903458816,
       "weight_pct": null
     },
     {
       "ticker": "LINE",
       "name": "Lineage, Inc.",
-      "market_value": 7463400448,
+      "market_value": 7523107840,
       "weight_pct": null
     },
     {
-      "ticker": "PBF",
-      "name": "PBF Energy Inc.",
-      "market_value": 6830605312,
+      "ticker": "TAP",
+      "name": "Molson Coors Beverage Company",
+      "market_value": 6848815616,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BLCO",
+      "name": "Bausch + Lomb Corporation",
+      "market_value": 6842499584,
+      "weight_pct": null
+    },
+    {
+      "ticker": "UGI",
+      "name": "UGI Corporation",
+      "market_value": 6829408768,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HR",
+      "name": "Healthcare Realty Trust Incorporated",
+      "market_value": 6990201344,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MOS",
+      "name": "The Mosaic Company",
+      "market_value": 6806317056,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CLF",
+      "name": "Cleveland-Cliffs Inc.",
+      "market_value": 6795666944,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SM",
+      "name": "SM Energy Company",
+      "market_value": 6773256192,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TTAN",
+      "name": "ServiceTitan, Inc.",
+      "market_value": 6770960896,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BEPC",
+      "name": "Brookfield Renewable Corporation",
+      "market_value": 6759259136,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FPS",
+      "name": "Forgent Power Solutions, Inc.",
+      "market_value": 7476773376,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CNM",
+      "name": "Core & Main, Inc.",
+      "market_value": 6963800064,
+      "weight_pct": null
+    },
+    {
+      "ticker": "EXLS",
+      "name": "ExlService Holdings, Inc.",
+      "market_value": 6723670016,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BOKF",
+      "name": "BOK Financial Corporation",
+      "market_value": 6715666944,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CBSH",
+      "name": "Commerce Bancshares, Inc.",
+      "market_value": 6710847488,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WAL",
+      "name": "Western Alliance Bancorporation",
+      "market_value": 6707898368,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VICR",
+      "name": "Vicor Corporation",
+      "market_value": 6692008448,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ARE",
+      "name": "Alexandria Real Estate Equities, Inc.",
+      "market_value": 6691251712,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NIO",
+      "name": "NIO Inc.",
+      "market_value": 6690131456,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CHE",
+      "name": "Chemed Corporation",
+      "market_value": 6636664320,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SUPN",
+      "name": "Supernus, Inc.",
+      "market_value": 6628475904,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PI",
+      "name": "Impinj, Inc.",
+      "market_value": 6626477568,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VLY",
+      "name": "Valley National Bancorp",
+      "market_value": 6624677376,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MAC",
+      "name": "The Macerich Company",
+      "market_value": 6892541440,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ELF",
+      "name": "e.l.f. Beauty, Inc.",
+      "market_value": 6612705792,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CROX",
+      "name": "Crocs, Inc.",
+      "market_value": 6608640000,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FLR",
+      "name": "Fluor Corporation",
+      "market_value": 6596361728,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CAVA",
+      "name": "CAVA Group, Inc.",
+      "market_value": 6595813376,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MSM",
+      "name": "MSC Industrial Direct Co., Inc.",
+      "market_value": 6591301120,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FORM",
+      "name": "FormFactor, Inc.",
+      "market_value": 6587415552,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AGCO",
+      "name": "AGCO Corporation",
+      "market_value": 6582046208,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NE",
+      "name": "Noble Corporation plc",
+      "market_value": 6566890496,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TFX",
+      "name": "Teleflex Incorporated",
+      "market_value": 6558386176,
+      "weight_pct": null
+    },
+    {
+      "ticker": "JBTM",
+      "name": "JBT Marel Corporation",
+      "market_value": 6545630208,
       "weight_pct": null
     },
     {
@@ -124,345 +262,195 @@
       "weight_pct": null
     },
     {
-      "ticker": "ELF",
-      "name": "e.l.f. Beauty, Inc.",
-      "market_value": 6799612416,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SSL",
-      "name": "Sasol Limited",
-      "market_value": 6788589056,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ZG",
-      "name": "Zillow Group, Inc.",
-      "market_value": 6752088576,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BZ",
-      "name": "Kanzhun Limited",
-      "market_value": 6742305792,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CHE",
-      "name": "Chemed Corporation",
-      "market_value": 6733992960,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HUT",
-      "name": "Hut 8 Corp.",
-      "market_value": 6712499712,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SAIC",
-      "name": "Science Applications International Corporation",
-      "market_value": 6712366080,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TWST",
-      "name": "Twist Bioscience Corporation",
-      "market_value": 6711510016,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AGCO",
-      "name": "AGCO Corporation",
-      "market_value": 6708916224,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IDCC",
-      "name": "InterDigital, Inc.",
-      "market_value": 6695842816,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VLY",
-      "name": "Valley National Bancorp",
-      "market_value": 6690649088,
-      "weight_pct": null
-    },
-    {
-      "ticker": "NFG",
-      "name": "National Fuel Gas Company",
-      "market_value": 6688182784,
-      "weight_pct": null
-    },
-    {
-      "ticker": "EXLS",
-      "name": "ExlService Holdings, Inc.",
-      "market_value": 6672401408,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BOKF",
-      "name": "BOK Financial Corporation",
-      "market_value": 6656123904,
-      "weight_pct": null
-    },
-    {
-      "ticker": "Z",
-      "name": "Zillow Group, Inc.",
-      "market_value": 6646093824,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FSV",
-      "name": "FirstService Corporation",
-      "market_value": 6634484224,
-      "weight_pct": null
-    },
-    {
-      "ticker": "WAL",
-      "name": "Western Alliance Bancorporation",
-      "market_value": 6630462464,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ARWR",
-      "name": "Arrowhead Pharmaceuticals, Inc.",
-      "market_value": 6623090688,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TFX",
-      "name": "Teleflex Incorporated",
-      "market_value": 6622637056,
-      "weight_pct": null
-    },
-    {
-      "ticker": "NIO",
-      "name": "NIO Inc.",
-      "market_value": 6589904896,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MAC",
-      "name": "The Macerich Company",
-      "market_value": 6848282112,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MOS",
-      "name": "The Mosaic Company",
-      "market_value": 6571068416,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OR",
-      "name": "OR Royalties Inc.",
-      "market_value": 6565243904,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities, Inc.",
-      "market_value": 6553665024,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ETSY",
-      "name": "Etsy, Inc.",
-      "market_value": 6553371136,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PPC",
-      "name": "Pilgrim's Pride Corporation",
-      "market_value": 6550461440,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CAG",
-      "name": "Conagra Brands, Inc.",
-      "market_value": 6530989568,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CPB",
-      "name": "The Campbell's Company",
-      "market_value": 6520570880,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LNC",
-      "name": "Lincoln National Corporation",
-      "market_value": 6516277760,
+      "ticker": "TEX",
+      "name": "Terex Corporation",
+      "market_value": 6510208000,
       "weight_pct": null
     },
     {
       "ticker": "TXNM",
       "name": "TXNM Energy, Inc.",
-      "market_value": 6511736320,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GATX",
-      "name": "GATX Corporation",
-      "market_value": 6483574784,
+      "market_value": 6493014528,
       "weight_pct": null
     },
     {
       "ticker": "KEX",
       "name": "Kirby Corporation",
-      "market_value": 6469320192,
+      "market_value": 6489600000,
       "weight_pct": null
     },
     {
-      "ticker": "TTMI",
-      "name": "TTM Technologies, Inc.",
-      "market_value": 6457411584,
+      "ticker": "AVT",
+      "name": "Avnet, Inc.",
+      "market_value": 6483398656,
       "weight_pct": null
     },
     {
-      "ticker": "CPA",
-      "name": "Copa Holdings, S.A.",
-      "market_value": 6457132032,
+      "ticker": "NFG",
+      "name": "National Fuel Gas Company",
+      "market_value": 6449556480,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VSXY",
+      "name": "Victorias Secret & Co.",
+      "market_value": 6432558080,
+      "weight_pct": null
+    },
+    {
+      "ticker": "INGM",
+      "name": "Ingram Micro Holding Corporation",
+      "market_value": 6424952320,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OR",
+      "name": "OR Royalties Inc.",
+      "market_value": 6421710336,
       "weight_pct": null
     },
     {
       "ticker": "PDI",
       "name": "PIMCO Dynamic Income Fund",
-      "market_value": 6434322432,
+      "market_value": 6400959488,
       "weight_pct": null
     },
     {
-      "ticker": "TFPM",
-      "name": "Triple Flag Precious Metals Corp.",
-      "market_value": 6427670528,
+      "ticker": "SAIC",
+      "name": "Science Applications International Corporation",
+      "market_value": 6397605888,
       "weight_pct": null
     },
     {
-      "ticker": "EMN",
-      "name": "Eastman Chemical Company",
-      "market_value": 6422870016,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IBP",
-      "name": "Installed Building Products, Inc.",
-      "market_value": 6405074432,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MSM",
-      "name": "MSC Industrial Direct Co., Inc.",
-      "market_value": 6402611712,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GXO",
-      "name": "GXO Logistics, Inc.",
-      "market_value": 6395190784,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FLR",
-      "name": "Fluor Corporation",
-      "market_value": 6381011968,
-      "weight_pct": null
-    },
-    {
-      "ticker": "NEU",
-      "name": "NewMarket Corporation",
-      "market_value": 6374746112,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GIL",
-      "name": "Gildan Activewear Inc.",
-      "market_value": 6372839424,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PSN",
-      "name": "Parsons Corporation",
-      "market_value": 6371382272,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SM",
-      "name": "SM Energy Company",
-      "market_value": 6364322304,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TEX",
-      "name": "Terex Corporation",
-      "market_value": 6361839616,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LAD",
-      "name": "Lithia Motors, Inc.",
-      "market_value": 6349664768,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ERAS",
-      "name": "Erasca, Inc.",
-      "market_value": 6348801536,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BOX",
-      "name": "Box, Inc.",
-      "market_value": 6345381888,
+      "ticker": "ALGM",
+      "name": "Allegro MicroSystems, Inc.",
+      "market_value": 6396379136,
       "weight_pct": null
     },
     {
       "ticker": "CHDN",
       "name": "Churchill Downs Incorporated",
-      "market_value": 6340721664,
+      "market_value": 6389390848,
       "weight_pct": null
     },
     {
-      "ticker": "RUSHB",
-      "name": "Rush Enterprises, Inc.",
-      "market_value": 6331876864,
+      "ticker": "ETSY",
+      "name": "Etsy, Inc.",
+      "market_value": 6386994176,
       "weight_pct": null
     },
     {
-      "ticker": "NE",
-      "name": "Noble Corporation plc",
-      "market_value": 6311431168,
+      "ticker": "BZ",
+      "name": "Kanzhun Limited",
+      "market_value": 6380837888,
       "weight_pct": null
     },
     {
-      "ticker": "JBTM",
-      "name": "JBT Marel Corporation",
-      "market_value": 6291773440,
+      "ticker": "CPA",
+      "name": "Copa Holdings, S.A.",
+      "market_value": 6375080960,
       "weight_pct": null
     },
     {
-      "ticker": "MP",
-      "name": "MP Materials Corp.",
-      "market_value": 6280380416,
+      "ticker": "GIL",
+      "name": "Gildan Activewear Inc.",
+      "market_value": 6374690816,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NEU",
+      "name": "NewMarket Corporation",
+      "market_value": 6371343360,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CHRD",
+      "name": "Chord Energy Corporation",
+      "market_value": 6367091712,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OWL",
+      "name": "Blue Owl Capital Inc.",
+      "market_value": 14452167680,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FSV",
+      "name": "FirstService Corporation",
+      "market_value": 6348652032,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GLBE",
+      "name": "Global-E Online Ltd.",
+      "market_value": 6344128512,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GXO",
+      "name": "GXO Logistics, Inc.",
+      "market_value": 6329633792,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ARWR",
+      "name": "Arrowhead Pharmaceuticals, Inc.",
+      "market_value": 6329045504,
       "weight_pct": null
     },
     {
       "ticker": "NXST",
       "name": "Nexstar Media Group, Inc.",
-      "market_value": 6265760768,
+      "market_value": 6308447744,
       "weight_pct": null
     },
     {
-      "ticker": "FTDR",
-      "name": "Frontdoor, Inc.",
-      "market_value": 6262749696,
+      "ticker": "KTOS",
+      "name": "Kratos Defense & Security Solutions, Inc.",
+      "market_value": 6305280000,
       "weight_pct": null
     },
     {
-      "ticker": "BEPC",
-      "name": "Brookfield Renewable Corporation",
-      "market_value": 6239458816,
+      "ticker": "BOX",
+      "name": "Box, Inc.",
+      "market_value": 6269364736,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CMC",
+      "name": "Commercial Metals Company",
+      "market_value": 6261041664,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MP",
+      "name": "MP Materials Corp.",
+      "market_value": 6258988544,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AMTM",
+      "name": "Amentum Holdings, Inc.",
+      "market_value": 6247951872,
+      "weight_pct": null
+    },
+    {
+      "ticker": "EMN",
+      "name": "Eastman Chemical Company",
+      "market_value": 6235374080,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NOV",
+      "name": "NOV Inc.",
+      "market_value": 6231838208,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LAD",
+      "name": "Lithia Motors, Inc.",
+      "market_value": 6211295232,
       "weight_pct": null
     },
     {
@@ -472,33 +460,27 @@
       "weight_pct": null
     },
     {
-      "ticker": "BB",
-      "name": "BlackBerry Limited",
-      "market_value": 6193190400,
+      "ticker": "TFPM",
+      "name": "Triple Flag Precious Metals Corp.",
+      "market_value": 6195246080,
       "weight_pct": null
     },
     {
-      "ticker": "VSXY",
-      "name": "Victorias Secret & Co.",
-      "market_value": 6192155648,
+      "ticker": "CAG",
+      "name": "Conagra Brands, Inc.",
+      "market_value": 6192027648,
       "weight_pct": null
     },
     {
-      "ticker": "OWL",
-      "name": "Blue Owl Capital Inc.",
-      "market_value": 14058161152,
+      "ticker": "JMKE",
+      "name": "Jersey Mike's Subs Inc.",
+      "market_value": 6187606016,
       "weight_pct": null
     },
     {
-      "ticker": "CWST",
-      "name": "Casella Waste Systems, Inc.",
-      "market_value": 6168390144,
-      "weight_pct": null
-    },
-    {
-      "ticker": "EPRT",
-      "name": "Essential Properties Realty Trust, Inc.",
-      "market_value": 6181534208,
+      "ticker": "MANE",
+      "name": "Veradermics, Incorporated",
+      "market_value": 6167290368,
       "weight_pct": null
     },
     {
@@ -508,159 +490,33 @@
       "weight_pct": null
     },
     {
-      "ticker": "AVT",
-      "name": "Avnet, Inc.",
-      "market_value": 6143769088,
+      "ticker": "ORA",
+      "name": "Ormat Technologies, Inc.",
+      "market_value": 6153910272,
       "weight_pct": null
     },
     {
-      "ticker": "AMTM",
-      "name": "Amentum Holdings, Inc.",
-      "market_value": 6135331840,
+      "ticker": "EPRT",
+      "name": "Essential Properties Realty Trust, Inc.",
+      "market_value": 6166079488,
       "weight_pct": null
     },
     {
-      "ticker": "GLBE",
-      "name": "Global-E Online Ltd.",
-      "market_value": 6120731648,
+      "ticker": "GATX",
+      "name": "GATX Corporation",
+      "market_value": 6126206976,
       "weight_pct": null
     },
     {
-      "ticker": "KTOS",
-      "name": "Kratos Defense & Security Solutions, Inc.",
-      "market_value": 6101944320,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CMC",
-      "name": "Commercial Metals Company",
-      "market_value": 6099374080,
-      "weight_pct": null
-    },
-    {
-      "ticker": "JMKE",
-      "name": "Jersey Mike's Subs Inc.",
-      "market_value": 6098667520,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SLG-PI",
-      "name": "SL Green Realty Corp.",
-      "market_value": null,
+      "ticker": "ZG",
+      "name": "Zillow Group, Inc.",
+      "market_value": 6120630272,
       "weight_pct": null
     },
     {
       "ticker": "OMF",
       "name": "OneMain Holdings, Inc.",
-      "market_value": 6084780544,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CHRD",
-      "name": "Chord Energy Corporation",
-      "market_value": 6075647488,
-      "weight_pct": null
-    },
-    {
-      "ticker": "URBN",
-      "name": "Urban Outfitters, Inc.",
-      "market_value": 6074225152,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SWX",
-      "name": "Southwest Gas Holdings, Inc.",
-      "market_value": 6019803648,
-      "weight_pct": null
-    },
-    {
-      "ticker": "KIM-PM",
-      "name": "Kimco Realty Corporation",
-      "market_value": null,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AG",
-      "name": "First Majestic Silver Corp.",
-      "market_value": 6005373440,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FORM",
-      "name": "FormFactor, Inc.",
-      "market_value": 5998303744,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FAF",
-      "name": "First American Financial Corporation",
-      "market_value": 5988165120,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CZR",
-      "name": "Caesars Entertainment, Inc.",
-      "market_value": 5985815040,
-      "weight_pct": null
-    },
-    {
-      "ticker": "NOV",
-      "name": "NOV Inc.",
-      "market_value": 5953758720,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CLF",
-      "name": "Cleveland-Cliffs Inc.",
-      "market_value": 5945495552,
-      "weight_pct": null
-    },
-    {
-      "ticker": "XMTR",
-      "name": "Xometry, Inc.",
-      "market_value": 5940739584,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PI",
-      "name": "Impinj, Inc.",
-      "market_value": 5921027584,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HRB",
-      "name": "H&R Block, Inc.",
-      "market_value": 5909911552,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SIGI",
-      "name": "Selective Insurance Group, Inc.",
-      "market_value": 5907881984,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MATX",
-      "name": "Matson, Inc.",
-      "market_value": 5905916416,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AUGO",
-      "name": "Aura Minerals Inc.",
-      "market_value": 5905057792,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SUPN",
-      "name": "Supernus, Inc.",
-      "market_value": 5893132800,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VICR",
-      "name": "Vicor Corporation",
-      "market_value": 5876101120,
+      "market_value": 6098515456,
       "weight_pct": null
     },
     {
@@ -670,177 +526,273 @@
       "weight_pct": null
     },
     {
-      "ticker": "RYN",
-      "name": "Rayonier Inc.",
-      "market_value": 5883597824,
+      "ticker": "POWL",
+      "name": "Powell Industries, Inc.",
+      "market_value": 6084190208,
       "weight_pct": null
     },
     {
-      "ticker": "VIPS",
-      "name": "Vipshop Holdings Limited",
-      "market_value": 5851039744,
+      "ticker": "Z",
+      "name": "Zillow Group, Inc.",
+      "market_value": 6077782016,
       "weight_pct": null
     },
     {
-      "ticker": "KLAR",
-      "name": "Klarna Group plc",
-      "market_value": 5849785344,
+      "ticker": "CWST",
+      "name": "Casella Waste Systems, Inc.",
+      "market_value": 6072924160,
       "weight_pct": null
     },
     {
-      "ticker": "ICL",
-      "name": "ICL Group Ltd",
-      "market_value": 5846954496,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MKTX",
-      "name": "MarketAxess Holdings Inc.",
-      "market_value": 5839399424,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VNT",
-      "name": "Vontier Corporation",
-      "market_value": 5828592128,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SRRK",
-      "name": "Scholar Rock Holding Corporation",
-      "market_value": 5826933760,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AN",
-      "name": "AutoNation, Inc.",
-      "market_value": 5821965824,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BLDR",
-      "name": "Builders FirstSource, Inc.",
-      "market_value": 5820425728,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OUT",
-      "name": "OUTFRONT Media Inc.",
-      "market_value": 5813520384,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FPS",
-      "name": "Forgent Power Solutions, Inc.",
-      "market_value": 6438670848,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GTES",
-      "name": "Gates Industrial Corporation Ltd.",
-      "market_value": 5788716544,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ATAT",
-      "name": "Atour Lifestyle Holdings Limited",
-      "market_value": 5785845760,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FCN",
-      "name": "FTI Consulting, Inc.",
-      "market_value": 5779523072,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SBSW",
-      "name": "Sibanye Stillwater Limited",
-      "market_value": 5772494848,
-      "weight_pct": null
-    },
-    {
-      "ticker": "WH",
-      "name": "Wyndham Hotels & Resorts, Inc.",
-      "market_value": 5760621056,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FIGR",
-      "name": "Figure Technology Solutions, Inc.",
-      "market_value": 5753484800,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HXL",
-      "name": "Hexcel Corporation",
-      "market_value": 5751832064,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BBUC",
-      "name": "Brookfield Business Corporation",
-      "market_value": 5751633408,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GVA",
-      "name": "Granite Construction Incorporated",
-      "market_value": 5749294592,
-      "weight_pct": null
-    },
-    {
-      "ticker": "RLI",
-      "name": "RLI Corp.",
-      "market_value": 5743342592,
-      "weight_pct": null
-    },
-    {
-      "ticker": "RNG",
-      "name": "RingCentral, Inc.",
-      "market_value": 5721745408,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VRNS",
-      "name": "Varonis Systems, Inc.",
-      "market_value": 5715350016,
+      "ticker": "PSN",
+      "name": "Parsons Corporation",
+      "market_value": 6063208960,
       "weight_pct": null
     },
     {
       "ticker": "HAE",
       "name": "Haemonetics Corporation",
-      "market_value": 5714046976,
+      "market_value": 6058310144,
       "weight_pct": null
     },
     {
-      "ticker": "SBRA",
-      "name": "Sabra Health Care REIT, Inc.",
-      "market_value": 5700281344,
+      "ticker": "FTDR",
+      "name": "Frontdoor, Inc.",
+      "market_value": 6055928320,
       "weight_pct": null
     },
     {
-      "ticker": "ENIC",
-      "name": "Enel Chile S.A.",
-      "market_value": 5699324416,
+      "ticker": "CZR",
+      "name": "Caesars Entertainment, Inc.",
+      "market_value": 6030652416,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SLG-PI",
+      "name": "SL Green Realty Corp.",
+      "market_value": null,
+      "weight_pct": null
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN Limited",
+      "market_value": 6017387520,
+      "weight_pct": null
+    },
+    {
+      "ticker": "RUSHB",
+      "name": "Rush Enterprises, Inc.",
+      "market_value": 6010054656,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SBSW",
+      "name": "Sibanye Stillwater Limited",
+      "market_value": 6009108992,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FIGR",
+      "name": "Figure Technology Solutions, Inc.",
+      "market_value": 5988044288,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TENB",
+      "name": "Tenable Holdings, Inc.",
+      "market_value": 5975746048,
+      "weight_pct": null
+    },
+    {
+      "ticker": "URBN",
+      "name": "Urban Outfitters, Inc.",
+      "market_value": 5974858240,
+      "weight_pct": null
+    },
+    {
+      "ticker": "KIM-PM",
+      "name": "Kimco Realty Corporation",
+      "market_value": null,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CPB",
+      "name": "The Campbell's Company",
+      "market_value": 5943555584,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WFRD",
+      "name": "Weatherford International Corp",
+      "market_value": 5936765952,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FAF",
+      "name": "First American Financial Corporation",
+      "market_value": 5930989056,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SIGI",
+      "name": "Selective Insurance Group, Inc.",
+      "market_value": 5919681536,
+      "weight_pct": null
+    },
+    {
+      "ticker": "IBP",
+      "name": "Installed Building Products, Inc.",
+      "market_value": 5916492800,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MWH",
+      "name": "SOLV Energy, Inc.",
+      "market_value": 5906947584,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HXL",
+      "name": "Hexcel Corporation",
+      "market_value": 5903236096,
       "weight_pct": null
     },
     {
       "ticker": "UGP",
       "name": "Ultrapar Participa\u00e7\u00f5es S.A.",
-      "market_value": 5684765184,
+      "market_value": 5887032320,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MKTX",
+      "name": "MarketAxess Holdings Inc.",
+      "market_value": 5883405312,
+      "weight_pct": null
+    },
+    {
+      "ticker": "RNG",
+      "name": "RingCentral, Inc.",
+      "market_value": 5879417856,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SWX",
+      "name": "Southwest Gas Holdings, Inc.",
+      "market_value": 5877700608,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GVA",
+      "name": "Granite Construction Incorporated",
+      "market_value": 5860943872,
+      "weight_pct": null
+    },
+    {
+      "ticker": "KLAR",
+      "name": "Klarna Group plc",
+      "market_value": 5853588992,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ICL",
+      "name": "ICL Group Ltd",
+      "market_value": 5808232448,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ENIC",
+      "name": "Enel Chile S.A.",
+      "market_value": 5782324224,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HRB",
+      "name": "H&R Block, Inc.",
+      "market_value": 5782280704,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WEX",
+      "name": "WEX Inc.",
+      "market_value": 5777170944,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GTES",
+      "name": "Gates Industrial Corporation Ltd.",
+      "market_value": 5773648384,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VNT",
+      "name": "Vontier Corporation",
+      "market_value": 5760864256,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OUT",
+      "name": "OUTFRONT Media Inc.",
+      "market_value": 5758907904,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VRNS",
+      "name": "Varonis Systems, Inc.",
+      "market_value": 5749939712,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LFST",
+      "name": "LifeStance Health Group, Inc.",
+      "market_value": 5743968256,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NPO",
+      "name": "Enpro Inc.",
+      "market_value": 5740111872,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SBRA",
+      "name": "Sabra Health Care REIT, Inc.",
+      "market_value": 5734336000,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MATX",
+      "name": "Matson, Inc.",
+      "market_value": 5730173952,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LFTO",
+      "name": "Liftoff Mobile, Inc.",
+      "market_value": 5728910848,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BBUC",
+      "name": "Brookfield Business Corporation",
+      "market_value": 5718848512,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MGY",
+      "name": "Magnolia Oil & Gas Corporation",
+      "market_value": 5833568256,
       "weight_pct": null
     },
     {
       "ticker": "MIDD",
       "name": "The Middleby Corporation",
-      "market_value": 5681378304,
+      "market_value": 5710995968,
       "weight_pct": null
     },
     {
-      "ticker": "INGM",
-      "name": "Ingram Micro Holding Corporation",
-      "market_value": 5673120768,
+      "ticker": "RELY",
+      "name": "Remitly Global, Inc.",
+      "market_value": 5710925312,
       "weight_pct": null
     },
     {
@@ -850,33 +802,21 @@
       "weight_pct": null
     },
     {
-      "ticker": "NPO",
-      "name": "Enpro Inc.",
-      "market_value": 5664737280,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MMYT",
-      "name": "MakeMyTrip Limited",
-      "market_value": 5662331392,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FBIN",
-      "name": "Fortune Brands Innovations, Inc.",
-      "market_value": 5661951488,
-      "weight_pct": null
-    },
-    {
       "ticker": "SGHC",
       "name": "Super Group (SGHC) Limited",
-      "market_value": 5661348352,
+      "market_value": 5686757888,
       "weight_pct": null
     },
     {
-      "ticker": "RYAN",
-      "name": "Ryan Specialty Holdings, Inc.",
-      "market_value": 11969555456,
+      "ticker": "CMBT",
+      "name": "Cmb.Tech NV",
+      "market_value": 5661212160,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LBTYB",
+      "name": "Liberty Global Ltd.",
+      "market_value": 5650659328,
       "weight_pct": null
     },
     {
@@ -886,207 +826,189 @@
       "weight_pct": null
     },
     {
-      "ticker": "ORA",
-      "name": "Ormat Technologies, Inc.",
-      "market_value": 5629393408,
+      "ticker": "OCTV",
+      "name": "Octave Intelligence plc",
+      "market_value": 5637193728,
       "weight_pct": null
     },
     {
-      "ticker": "WPP",
-      "name": "WPP plc",
-      "market_value": 5623447552,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MGY",
-      "name": "Magnolia Oil & Gas Corporation",
-      "market_value": 5738426368,
-      "weight_pct": null
-    },
-    {
-      "ticker": "UBSI",
-      "name": "United Bankshares, Inc.",
-      "market_value": 5608971264,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ACT",
-      "name": "Enact Holdings, Inc.",
-      "market_value": 5595467264,
-      "weight_pct": null
-    },
-    {
-      "ticker": "KVYO",
-      "name": "Klaviyo, Inc.",
-      "market_value": 5594644480,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PSMT",
-      "name": "PriceSmart, Inc.",
-      "market_value": 5592132608,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ACI",
-      "name": "Albertsons Companies, Inc.",
-      "market_value": 5570511872,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CHH",
-      "name": "Choice Hotels International, Inc.",
-      "market_value": 5568463872,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ALGM",
-      "name": "Allegro MicroSystems, Inc.",
-      "market_value": 5562798592,
-      "weight_pct": null
-    },
-    {
-      "ticker": "EXP",
-      "name": "Eagle Materials Inc.",
-      "market_value": 5551707136,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MRCY",
-      "name": "Mercury Systems, Inc.",
-      "market_value": 5550012416,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SXT",
-      "name": "Sensient Technologies Corporation",
-      "market_value": 5545368064,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TENB",
-      "name": "Tenable Holdings, Inc.",
-      "market_value": 5521138176,
-      "weight_pct": null
-    },
-    {
-      "ticker": "WEX",
-      "name": "WEX Inc.",
-      "market_value": 5515573248,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SPHR",
-      "name": "Sphere Entertainment Co.",
-      "market_value": 5508198400,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ESNT",
-      "name": "Essent Group Ltd.",
-      "market_value": 5503528448,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TAL",
-      "name": "TAL Education Group",
-      "market_value": 5497089536,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MMED",
-      "name": "MiniMed Group, Inc.",
-      "market_value": 5489034240,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LFST",
-      "name": "LifeStance Health Group, Inc.",
-      "market_value": 5474779136,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BYD",
-      "name": "Boyd Gaming Corporation",
-      "market_value": 5470993920,
-      "weight_pct": null
-    },
-    {
-      "ticker": "NJR",
-      "name": "New Jersey Resources Corporation",
-      "market_value": 5465935872,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OGC",
-      "name": "OceanaGold Corporation",
-      "market_value": 5445540352,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LIVN",
-      "name": "LivaNova PLC",
-      "market_value": 5432110080,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ST",
-      "name": "Sensata Technologies Holding plc",
-      "market_value": 5429477376,
-      "weight_pct": null
-    },
-    {
-      "ticker": "POWL",
-      "name": "Powell Industries, Inc.",
-      "market_value": 5424291328,
-      "weight_pct": null
-    },
-    {
-      "ticker": "RELY",
-      "name": "Remitly Global, Inc.",
-      "market_value": 5423078912,
+      "ticker": "FCN",
+      "name": "FTI Consulting, Inc.",
+      "market_value": 5629897728,
       "weight_pct": null
     },
     {
       "ticker": "CON",
       "name": "Concentra Group Holdings Parent, Inc.",
-      "market_value": 5419691520,
+      "market_value": 5612039680,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AG",
+      "name": "First Majestic Silver Corp.",
+      "market_value": 5610931712,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MMED",
+      "name": "MiniMed Group, Inc.",
+      "market_value": 5610074624,
+      "weight_pct": null
+    },
+    {
+      "ticker": "RLI",
+      "name": "RLI Corp.",
+      "market_value": 5581894144,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AUGO",
+      "name": "Aura Minerals Inc.",
+      "market_value": 5575507968,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AN",
+      "name": "AutoNation, Inc.",
+      "market_value": 5568975872,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CIG",
+      "name": "Companhia Energ\u00e9tica de Minas Gerais - CEMIG",
+      "market_value": 5549723136,
+      "weight_pct": null
+    },
+    {
+      "ticker": "UBSI",
+      "name": "United Bankshares, Inc.",
+      "market_value": 5548442624,
       "weight_pct": null
     },
     {
       "ticker": "VIST",
       "name": "Vista Energy, S.A.B. de C.V.",
-      "market_value": 5419421184,
+      "market_value": 5529578496,
       "weight_pct": null
     },
     {
-      "ticker": "DOCS",
-      "name": "Doximity, Inc.",
-      "market_value": 5418295296,
+      "ticker": "TAL",
+      "name": "TAL Education Group",
+      "market_value": 5524824576,
       "weight_pct": null
     },
     {
-      "ticker": "OCTV",
-      "name": "Octave Intelligence plc",
-      "market_value": 5414390272,
+      "ticker": "CRUS",
+      "name": "Cirrus Logic, Inc.",
+      "market_value": 5520726528,
       "weight_pct": null
     },
     {
-      "ticker": "MWH",
-      "name": "SOLV Energy, Inc.",
-      "market_value": 5412337664,
+      "ticker": "ACT",
+      "name": "Enact Holdings, Inc.",
+      "market_value": 5518835712,
       "weight_pct": null
     },
     {
-      "ticker": "WFRD",
-      "name": "Weatherford International Corp",
-      "market_value": 5399036416,
+      "ticker": "RYAN",
+      "name": "Ryan Specialty Holdings, Inc.",
+      "market_value": 11662904320,
       "weight_pct": null
     },
     {
-      "ticker": "FNB",
-      "name": "F.N.B. Corporation",
-      "market_value": 5381901824,
+      "ticker": "SIMO",
+      "name": "Silicon Motion Technology Corporation",
+      "market_value": 5506697216,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WH",
+      "name": "Wyndham Hotels & Resorts, Inc.",
+      "market_value": 5506197504,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ST",
+      "name": "Sensata Technologies Holding plc",
+      "market_value": 5502258688,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VSEC",
+      "name": "VSE Corporation",
+      "market_value": 5491318784,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WPP",
+      "name": "WPP plc",
+      "market_value": 5487553024,
+      "weight_pct": null
+    },
+    {
+      "ticker": "RYN",
+      "name": "Rayonier Inc.",
+      "market_value": 5509753344,
+      "weight_pct": null
+    },
+    {
+      "ticker": "YOU",
+      "name": "Clear Secure, Inc.",
+      "market_value": 8278532608,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LUMN",
+      "name": "Lumen Technologies, Inc.",
+      "market_value": 5464526336,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DY",
+      "name": "Dycom Industries, Inc.",
+      "market_value": 5464458752,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ESNT",
+      "name": "Essent Group Ltd.",
+      "market_value": 5463941120,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WAY",
+      "name": "Waystar Holding Corp.",
+      "market_value": 5458151424,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SRRK",
+      "name": "Scholar Rock Holding Corporation",
+      "market_value": 5448719872,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BYD",
+      "name": "Boyd Gaming Corporation",
+      "market_value": 5416581120,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DPC",
+      "name": "DPC Holdings PLC",
+      "market_value": 5394582016,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MAIN",
+      "name": "Main Street Capital Corporation",
+      "market_value": 5391487488,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OGC",
+      "name": "OceanaGold Corporation",
+      "market_value": 5383809536,
       "weight_pct": null
     },
     {
@@ -1096,621 +1018,711 @@
       "weight_pct": null
     },
     {
-      "ticker": "LPX",
-      "name": "Louisiana-Pacific Corporation",
-      "market_value": 5375302656,
+      "ticker": "MTDR",
+      "name": "Matador Resources Company",
+      "market_value": 5364465664,
       "weight_pct": null
     },
     {
-      "ticker": "MANE",
-      "name": "Veradermics, Incorporated",
-      "market_value": 5371483648,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CMBT",
-      "name": "Cmb.Tech NV",
-      "market_value": 5368140800,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SKY",
-      "name": "Champion Homes, Inc.",
-      "market_value": 5348794880,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MMSI",
-      "name": "Merit Medical Systems, Inc.",
-      "market_value": 5342025728,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BVN",
-      "name": "Compa\u00f1\u00eda de Minas Buenaventura S.A.A.",
-      "market_value": 5341343744,
+      "ticker": "LIVN",
+      "name": "LivaNova PLC",
+      "market_value": 5351683584,
       "weight_pct": null
     },
     {
       "ticker": "BRZE",
       "name": "Braze, Inc.",
-      "market_value": 5340179456,
-      "weight_pct": null
-    },
-    {
-      "ticker": "INGR",
-      "name": "Ingredion Incorporated",
-      "market_value": 5335550464,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TREX",
-      "name": "Trex Company, Inc.",
-      "market_value": 5332632576,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CIG",
-      "name": "Companhia Energ\u00e9tica de Minas Gerais - CEMIG",
-      "market_value": 5320868352,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CRUS",
-      "name": "Cirrus Logic, Inc.",
-      "market_value": 5315793408,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BILL",
-      "name": "BILL Holdings, Inc.",
-      "market_value": 5313446400,
-      "weight_pct": null
-    },
-    {
-      "ticker": "YOU",
-      "name": "Clear Secure, Inc.",
-      "market_value": 8012992000,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MTDR",
-      "name": "Matador Resources Company",
-      "market_value": 5272892928,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IFS",
-      "name": "Intercorp Financial Services Inc.",
-      "market_value": 5262375936,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CVCO",
-      "name": "Cavco Industries, Inc.",
-      "market_value": 5251630592,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OGS",
-      "name": "ONE Gas, Inc.",
-      "market_value": 5250457600,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MAIN",
-      "name": "Main Street Capital Corporation",
-      "market_value": 5248840192,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BGC",
-      "name": "BGC Group, Inc.",
-      "market_value": 5237485568,
-      "weight_pct": null
-    },
-    {
-      "ticker": "RUSHA",
-      "name": "Rush Enterprises, Inc.",
-      "market_value": 5237449728,
-      "weight_pct": null
-    },
-    {
-      "ticker": "POR",
-      "name": "Portland General Electric Company",
-      "market_value": 5236919296,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GBCI",
-      "name": "Glacier Bancorp, Inc.",
-      "market_value": 5229773312,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HOMB",
-      "name": "Home BancShares, Inc.",
-      "market_value": 5229557760,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VIRT",
-      "name": "Virtu Financial, Inc.",
-      "market_value": 12781515776,
+      "market_value": 5351651840,
       "weight_pct": null
     },
     {
       "ticker": "BLTE",
       "name": "Belite Bio, Inc",
-      "market_value": 5218513408,
+      "market_value": 5329796096,
       "weight_pct": null
     },
     {
-      "ticker": "VEON",
-      "name": "VEON Ltd.",
-      "market_value": 5217612288,
+      "ticker": "FBIN",
+      "name": "Fortune Brands Innovations, Inc.",
+      "market_value": 5325480960,
       "weight_pct": null
     },
     {
-      "ticker": "REYN",
-      "name": "Reynolds Consumer Products Inc.",
-      "market_value": 5198168064,
+      "ticker": "MRCY",
+      "name": "Mercury Systems, Inc.",
+      "market_value": 5320335872,
       "weight_pct": null
     },
     {
-      "ticker": "BCPC",
-      "name": "Balchem Corporation",
-      "market_value": 5192732672,
+      "ticker": "VIPS",
+      "name": "Vipshop Holdings Limited",
+      "market_value": 5312799744,
       "weight_pct": null
     },
     {
-      "ticker": "ALH",
-      "name": "Alliance Laundry Holdings Inc.",
-      "market_value": 5184141312,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PTCT",
-      "name": "PTC Therapeutics, Inc.",
-      "market_value": 5176403968,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CTVA",
-      "name": "Corteva, Inc.",
-      "market_value": 5171753472,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DY",
-      "name": "Dycom Industries, Inc.",
-      "market_value": 5151036416,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DLB",
-      "name": "Dolby Laboratories, Inc.",
-      "market_value": 5148973568,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PECO",
-      "name": "Phillips Edison & Company, Inc.",
-      "market_value": 5631962112,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TPC",
-      "name": "Tutor Perini Corporation",
-      "market_value": 5130220032,
-      "weight_pct": null
-    },
-    {
-      "ticker": "WAY",
-      "name": "Waystar Holding Corp.",
-      "market_value": 5125314048,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VSEC",
-      "name": "VSE Corporation",
-      "market_value": 5123022848,
-      "weight_pct": null
-    },
-    {
-      "ticker": "WFG",
-      "name": "West Fraser Timber Co. Ltd.",
-      "market_value": 5120287232,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DPC",
-      "name": "DPC Holdings PLC",
-      "market_value": 5118204928,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IREN",
-      "name": "IREN Limited",
-      "market_value": 5117750272,
+      "ticker": "MMYT",
+      "name": "MakeMyTrip Limited",
+      "market_value": 5309611520,
       "weight_pct": null
     },
     {
       "ticker": "BCO",
       "name": "The Brink's Company",
-      "market_value": 5116727296,
+      "market_value": 5300895232,
       "weight_pct": null
     },
     {
-      "ticker": "LSTR",
-      "name": "Landstar System, Inc.",
-      "market_value": 5115668992,
+      "ticker": "BILL",
+      "name": "BILL Holdings, Inc.",
+      "market_value": 5296236544,
       "weight_pct": null
     },
     {
-      "ticker": "MTG",
-      "name": "MGIC Investment Corporation",
-      "market_value": 5099069952,
+      "ticker": "ATAT",
+      "name": "Atour Lifestyle Holdings Limited",
+      "market_value": 5291140096,
       "weight_pct": null
     },
     {
-      "ticker": "BXSL",
-      "name": "Blackstone Secured Lending Fund",
-      "market_value": 5097268224,
+      "ticker": "KVYO",
+      "name": "Klaviyo, Inc.",
+      "market_value": 5290556928,
       "weight_pct": null
     },
     {
-      "ticker": "SSRM",
-      "name": "SSR Mining Inc.",
-      "market_value": 5080900096,
+      "ticker": "INGR",
+      "name": "Ingredion Incorporated",
+      "market_value": 5275753984,
       "weight_pct": null
     },
     {
-      "ticker": "SIMO",
-      "name": "Silicon Motion Technology Corporation",
-      "market_value": 5064195072,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VSNT",
-      "name": "Versant Media Group, Inc.",
-      "market_value": 5063780352,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OTEX",
-      "name": "Open Text Corporation",
-      "market_value": 5062675968,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BILI",
-      "name": "Bilibili Inc.",
-      "market_value": 5044531200,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SITE",
-      "name": "SiteOne Landscape Supply, Inc.",
-      "market_value": 5022282752,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PLXS",
-      "name": "Plexus Corp.",
-      "market_value": 5012602368,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OBDC",
-      "name": "Blue Owl Capital Corporation",
-      "market_value": 4998302208,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PAGP",
-      "name": "Plains GP Holdings, L.P.",
-      "market_value": 5874246656,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TNL",
-      "name": "Travel + Leisure Co.",
-      "market_value": 4986677760,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GHC",
-      "name": "Graham Holdings Company",
-      "market_value": 4981115392,
-      "weight_pct": null
-    },
-    {
-      "ticker": "EWTX",
-      "name": "Edgewise Therapeutics, Inc.",
-      "market_value": 4969422336,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MDA",
-      "name": "MDA Space Ltd.",
-      "market_value": 4957682176,
+      "ticker": "FNB",
+      "name": "F.N.B. Corporation",
+      "market_value": 5273140736,
       "weight_pct": null
     },
     {
       "ticker": "INSW",
       "name": "International Seaways, Inc.",
-      "market_value": 4941606400,
+      "market_value": 5271558656,
       "weight_pct": null
     },
     {
-      "ticker": "FND",
-      "name": "Floor & Decor Holdings, Inc.",
-      "market_value": 4921939456,
+      "ticker": "POR",
+      "name": "Portland General Electric Company",
+      "market_value": 5269076992,
       "weight_pct": null
     },
     {
-      "ticker": "LEA",
-      "name": "Lear Corporation",
-      "market_value": 4916551680,
+      "ticker": "ALH",
+      "name": "Alliance Laundry Holdings Inc.",
+      "market_value": 5264137728,
       "weight_pct": null
     },
     {
-      "ticker": "NXE",
-      "name": "NexGen Energy Ltd.",
-      "market_value": 4912567808,
+      "ticker": "BVN",
+      "name": "Compa\u00f1\u00eda de Minas Buenaventura S.A.A.",
+      "market_value": 5260067840,
       "weight_pct": null
     },
     {
-      "ticker": "VVV",
-      "name": "Valvoline Inc.",
-      "market_value": 4895630848,
+      "ticker": "VEON",
+      "name": "VEON Ltd.",
+      "market_value": 5258584576,
       "weight_pct": null
     },
     {
       "ticker": "ADPT",
       "name": "Adaptive Biotechnologies Corporation",
-      "market_value": 4880582144,
+      "market_value": 5257754624,
       "weight_pct": null
     },
     {
-      "ticker": "WTM",
-      "name": "White Mountains Insurance Group, Ltd.",
-      "market_value": 4878475264,
+      "ticker": "PLXS",
+      "name": "Plexus Corp.",
+      "market_value": 5252825600,
       "weight_pct": null
     },
     {
-      "ticker": "KRG",
-      "name": "Kite Realty Group Trust",
-      "market_value": 5008682496,
+      "ticker": "SXT",
+      "name": "Sensient Technologies Corporation",
+      "market_value": 5250841600,
       "weight_pct": null
     },
     {
-      "ticker": "CAKE",
-      "name": "The Cheesecake Factory Incorporated",
-      "market_value": 4872369664,
+      "ticker": "DOCS",
+      "name": "Doximity, Inc.",
+      "market_value": 5248806400,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TPC",
+      "name": "Tutor Perini Corporation",
+      "market_value": 5230626816,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NXE",
+      "name": "NexGen Energy Ltd.",
+      "market_value": 5215303168,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MMSI",
+      "name": "Merit Medical Systems, Inc.",
+      "market_value": 5214406144,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MDA",
+      "name": "MDA Space Ltd.",
+      "market_value": 5210675200,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OGS",
+      "name": "ONE Gas, Inc.",
+      "market_value": 5186972160,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FRVO",
+      "name": "Fervo Energy Company",
+      "market_value": 5186466816,
+      "weight_pct": null
+    },
+    {
+      "ticker": "IFS",
+      "name": "Intercorp Financial Services Inc.",
+      "market_value": 5182360576,
       "weight_pct": null
     },
     {
       "ticker": "NICE",
       "name": "NICE Ltd.",
-      "market_value": 4872176128,
+      "market_value": 5175037952,
       "weight_pct": null
     },
     {
-      "ticker": "HAFN",
-      "name": "Hafnia Limited",
-      "market_value": 4871513600,
+      "ticker": "BCPC",
+      "name": "Balchem Corporation",
+      "market_value": 5164132864,
       "weight_pct": null
     },
     {
-      "ticker": "CAR",
-      "name": "Avis Budget Group, Inc.",
-      "market_value": 4864957952,
+      "ticker": "NJR",
+      "name": "New Jersey Resources Corporation",
+      "market_value": 5163742208,
       "weight_pct": null
     },
     {
-      "ticker": "HRI",
-      "name": "Herc Holdings Inc.",
-      "market_value": 4860224000,
+      "ticker": "CHH",
+      "name": "Choice Hotels International, Inc.",
+      "market_value": 5159875584,
       "weight_pct": null
     },
     {
-      "ticker": "NIQ",
-      "name": "NIQ Global Intelligence plc",
-      "market_value": 4858203648,
+      "ticker": "CTVA",
+      "name": "Corteva, Inc.",
+      "market_value": 5158406656,
       "weight_pct": null
     },
     {
-      "ticker": "CUZ",
-      "name": "Cousins Properties Incorporated",
-      "market_value": 4851517952,
+      "ticker": "PSMT",
+      "name": "PriceSmart, Inc.",
+      "market_value": 5153339904,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OTEX",
+      "name": "Open Text Corporation",
+      "market_value": 5137553920,
       "weight_pct": null
     },
     {
       "ticker": "IRDM",
       "name": "Iridium Communications Inc.",
-      "market_value": 4841237504,
+      "market_value": 5135865856,
       "weight_pct": null
     },
     {
-      "ticker": "SNDR",
-      "name": "Schneider National, Inc.",
-      "market_value": 4840319488,
+      "ticker": "BXSL",
+      "name": "Blackstone Secured Lending Fund",
+      "market_value": 5134594048,
       "weight_pct": null
     },
     {
-      "ticker": "ASB",
-      "name": "Associated Banc-Corp",
-      "market_value": 4835778048,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GOLF",
-      "name": "Acushnet Holdings Corp.",
-      "market_value": 4835518976,
-      "weight_pct": null
-    },
-    {
-      "ticker": "RXO",
-      "name": "RXO, Inc.",
-      "market_value": 4834188800,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OMAB",
-      "name": "Grupo Aeroportuario del Centro Norte, S.A.B. de C.V.",
-      "market_value": 4833392640,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ABCB",
-      "name": "Ameris Bancorp",
-      "market_value": 4794679296,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ESAB",
-      "name": "ESAB Corporation",
-      "market_value": 4792543744,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CNX",
-      "name": "CNX Resources Corporation",
-      "market_value": 4781562368,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PATH",
-      "name": "UiPath, Inc.",
-      "market_value": 4772048384,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IONS",
-      "name": "Ionis Pharmaceuticals, Inc.",
-      "market_value": 4771516928,
-      "weight_pct": null
-    },
-    {
-      "ticker": "M",
-      "name": "Macy's, Inc.",
-      "market_value": 4770835456,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LKQ",
-      "name": "LKQ Corporation",
-      "market_value": 4770323456,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IBRX",
-      "name": "ImmunityBio, Inc.",
-      "market_value": 4755302400,
+      "ticker": "EXP",
+      "name": "Eagle Materials Inc.",
+      "market_value": 5130989056,
       "weight_pct": null
     },
     {
       "ticker": "CHEF",
       "name": "The Chefs' Warehouse, Inc.",
-      "market_value": 4747017728,
+      "market_value": 5128621568,
       "weight_pct": null
     },
     {
-      "ticker": "SR",
-      "name": "Spire Inc.",
-      "market_value": 4744806400,
+      "ticker": "OBDC",
+      "name": "Blue Owl Capital Corporation",
+      "market_value": 5125709824,
       "weight_pct": null
     },
     {
-      "ticker": "OPCH",
-      "name": "Option Care Health, Inc.",
-      "market_value": 4727678976,
+      "ticker": "PTCT",
+      "name": "PTC Therapeutics, Inc.",
+      "market_value": 5117922816,
       "weight_pct": null
     },
     {
-      "ticker": "OZK",
-      "name": "Bank OZK",
-      "market_value": 4727148032,
+      "ticker": "MTG",
+      "name": "MGIC Investment Corporation",
+      "market_value": 5101059584,
       "weight_pct": null
     },
     {
-      "ticker": "KNTK",
-      "name": "Kinetik Holdings Inc.",
-      "market_value": 9750013952,
+      "ticker": "KRMN",
+      "name": "Karman Holdings Inc.",
+      "market_value": 5094595584,
       "weight_pct": null
     },
     {
-      "ticker": "MTN",
-      "name": "Vail Resorts, Inc.",
-      "market_value": 4722438656,
+      "ticker": "BLDR",
+      "name": "Builders FirstSource, Inc.",
+      "market_value": 5086551040,
       "weight_pct": null
     },
     {
-      "ticker": "ENS",
-      "name": "EnerSys",
-      "market_value": 4721291264,
+      "ticker": "VSNT",
+      "name": "Versant Media Group, Inc.",
+      "market_value": 5083600896,
       "weight_pct": null
     },
     {
-      "ticker": "APLE",
-      "name": "Apple Hospitality REIT, Inc.",
-      "market_value": 4688998400,
+      "ticker": "GBCI",
+      "name": "Glacier Bancorp, Inc.",
+      "market_value": 5081318912,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PRM",
+      "name": "Perimeter Group Inc.",
+      "market_value": 5063735296,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HOMB",
+      "name": "Home BancShares, Inc.",
+      "market_value": 5060605952,
+      "weight_pct": null
+    },
+    {
+      "ticker": "RUSHA",
+      "name": "Rush Enterprises, Inc.",
+      "market_value": 5046912000,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BGC",
+      "name": "BGC Group, Inc.",
+      "market_value": 5028080640,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SKY",
+      "name": "Champion Homes, Inc.",
+      "market_value": 5021383680,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PECO",
+      "name": "Phillips Edison & Company, Inc.",
+      "market_value": 5501874176,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NSIT",
+      "name": "Insight Enterprises, Inc.",
+      "market_value": 5008986624,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BILI",
+      "name": "Bilibili Inc.",
+      "market_value": 5008978432,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ACI",
+      "name": "Albertsons Companies, Inc.",
+      "market_value": 5005933056,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PAGP",
+      "name": "Plains GP Holdings, L.P.",
+      "market_value": 5881242112,
+      "weight_pct": null
+    },
+    {
+      "ticker": "REYN",
+      "name": "Reynolds Consumer Products Inc.",
+      "market_value": 4985180160,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TEO",
+      "name": "Telecom Argentina S.A.",
+      "market_value": 4983633920,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CVCO",
+      "name": "Cavco Industries, Inc.",
+      "market_value": 4983116288,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NOVT",
+      "name": "Novanta Inc.",
+      "market_value": 4960715264,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AGX",
+      "name": "Argan, Inc.",
+      "market_value": 4947110912,
+      "weight_pct": null
+    },
+    {
+      "ticker": "M",
+      "name": "Macy's, Inc.",
+      "market_value": 4921138688,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MIR",
+      "name": "Mirion Technologies, Inc.",
+      "market_value": 5030058496,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SEI",
+      "name": "Solaris Energy Infrastructure, Inc.",
+      "market_value": 7064166400,
       "weight_pct": null
     },
     {
       "ticker": "GPGI",
       "name": "GPGI, Inc.",
-      "market_value": 4681915392,
+      "market_value": 4905139712,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LSTR",
+      "name": "Landstar System, Inc.",
+      "market_value": 4898584064,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SSRM",
+      "name": "SSR Mining Inc.",
+      "market_value": 4897301504,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SPHR",
+      "name": "Sphere Entertainment Co.",
+      "market_value": 4895732736,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HRI",
+      "name": "Herc Holdings Inc.",
+      "market_value": 4895360000,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TREX",
+      "name": "Trex Company, Inc.",
+      "market_value": 4890911744,
+      "weight_pct": null
+    },
+    {
+      "ticker": "KNTK",
+      "name": "Kinetik Holdings Inc.",
+      "market_value": 10030750720,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PL",
+      "name": "Planet Labs PBC",
+      "market_value": 4856784384,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MXL",
+      "name": "MaxLinear, Inc.",
+      "market_value": 4853940224,
+      "weight_pct": null
+    },
+    {
+      "ticker": "RXO",
+      "name": "RXO, Inc.",
+      "market_value": 4850687488,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CAKE",
+      "name": "The Cheesecake Factory Incorporated",
+      "market_value": 4844450304,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VIRT",
+      "name": "Virtu Financial, Inc.",
+      "market_value": 11827832832,
       "weight_pct": null
     },
     {
       "ticker": "SHC",
       "name": "Sotera Health Company",
-      "market_value": 4678632960,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BROS",
-      "name": "Dutch Bros Inc.",
-      "market_value": 4666870272,
+      "market_value": 4832873984,
       "weight_pct": null
     },
     {
       "ticker": "AROC",
       "name": "Archrock, Inc.",
-      "market_value": 4666171392,
+      "market_value": 4827496960,
       "weight_pct": null
     },
     {
-      "ticker": "CNK",
-      "name": "Cinemark Holdings, Inc.",
-      "market_value": 4665728000,
+      "ticker": "CAR",
+      "name": "Avis Budget Group, Inc.",
+      "market_value": 4823966208,
+      "weight_pct": null
+    },
+    {
+      "ticker": "EWTX",
+      "name": "Edgewise Therapeutics, Inc.",
+      "market_value": 4817241600,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ENS",
+      "name": "EnerSys",
+      "market_value": 4809190400,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LPX",
+      "name": "Louisiana-Pacific Corporation",
+      "market_value": 4808892416,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NIQ",
+      "name": "NIQ Global Intelligence plc",
+      "market_value": 4807997440,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SITE",
+      "name": "SiteOne Landscape Supply, Inc.",
+      "market_value": 4805760000,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TAC",
+      "name": "TransAlta Corporation",
+      "market_value": 4785618944,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PATH",
+      "name": "UiPath, Inc.",
+      "market_value": 4782536192,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TNL",
+      "name": "Travel + Leisure Co.",
+      "market_value": 4781811712,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CUZ",
+      "name": "Cousins Properties Incorporated",
+      "market_value": 4770851328,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SNDR",
+      "name": "Schneider National, Inc.",
+      "market_value": 4766662144,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WTM",
+      "name": "White Mountains Insurance Group, Ltd.",
+      "market_value": 4749586944,
+      "weight_pct": null
+    },
+    {
+      "ticker": "KRG",
+      "name": "Kite Realty Group Trust",
+      "market_value": 4870455808,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GOLF",
+      "name": "Acushnet Holdings Corp.",
+      "market_value": 4742275584,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CE",
+      "name": "Celanese Corporation",
+      "market_value": 4741319168,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MYRG",
+      "name": "MYR Group Inc.",
+      "market_value": 4736240640,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ASB",
+      "name": "Associated Banc-Corp",
+      "market_value": 4733639680,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DFTX",
+      "name": "Definium Therapeutics, Inc.",
+      "market_value": 4723047936,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MGNI",
+      "name": "Magnite, Inc.",
+      "market_value": 4720235520,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OPCH",
+      "name": "Option Care Health, Inc.",
+      "market_value": 4712698880,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WFG",
+      "name": "West Fraser Timber Co. Ltd.",
+      "market_value": 4710757888,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OMAB",
+      "name": "Grupo Aeroportuario del Centro Norte, S.A.B. de C.V.",
+      "market_value": 4705956864,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DLB",
+      "name": "Dolby Laboratories, Inc.",
+      "market_value": 4700058112,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CNX",
+      "name": "CNX Resources Corporation",
+      "market_value": 4698702848,
       "weight_pct": null
     },
     {
       "ticker": "CAI",
       "name": "Caris Life Sciences, Inc.",
-      "market_value": 4660248576,
+      "market_value": 4683191296,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SYNA",
+      "name": "Synaptics Incorporated",
+      "market_value": 4680019456,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DOX",
+      "name": "Amdocs Limited",
+      "market_value": 4674600448,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BLLN",
+      "name": "BillionToOne, Inc.",
+      "market_value": 4672857600,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WHD",
+      "name": "Cactus, Inc.",
+      "market_value": 4671494656,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ESAB",
+      "name": "ESAB Corporation",
+      "market_value": 4666947584,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HASI",
+      "name": "HA Sustainable Infrastructure Capital, Inc.",
+      "market_value": 4654641152,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CIGI",
+      "name": "Colliers International Group Inc.",
+      "market_value": 4651469312,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LEA",
+      "name": "Lear Corporation",
+      "market_value": 4650531840,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MRX",
+      "name": "Marex Group Limited",
+      "market_value": 4645798400,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VVV",
+      "name": "Valvoline Inc.",
+      "market_value": 4643388416,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OZK",
+      "name": "Bank OZK",
+      "market_value": 4643081216,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ABCB",
+      "name": "Ameris Bancorp",
+      "market_value": 4640551936,
       "weight_pct": null
     },
     {
       "ticker": "RITM",
       "name": "Rithm Capital Corp.",
-      "market_value": 4645946368,
-      "weight_pct": null
-    },
-    {
-      "ticker": "KBR",
-      "name": "KBR, Inc.",
-      "market_value": 4645855232,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AUB",
-      "name": "Atlantic Union Bankshares Corporation",
-      "market_value": 4639579136,
+      "market_value": 4640362496,
       "weight_pct": null
     },
     {
@@ -1720,93 +1732,99 @@
       "weight_pct": null
     },
     {
-      "ticker": "SYNA",
-      "name": "Synaptics Incorporated",
-      "market_value": 4629166592,
+      "ticker": "CNO",
+      "name": "CNO Financial Group, Inc.",
+      "market_value": 4634152960,
       "weight_pct": null
     },
     {
-      "ticker": "PRM",
-      "name": "Perimeter Group Inc.",
-      "market_value": 4627969024,
+      "ticker": "SR",
+      "name": "Spire Inc.",
+      "market_value": 4627091456,
       "weight_pct": null
     },
     {
-      "ticker": "NSIT",
-      "name": "Insight Enterprises, Inc.",
-      "market_value": 4625230848,
+      "ticker": "LAUR",
+      "name": "Laureate Education, Inc.",
+      "market_value": 4626220032,
       "weight_pct": null
     },
     {
-      "ticker": "CSW",
-      "name": "CSW Industrials, Inc.",
-      "market_value": 4625177088,
+      "ticker": "KGS",
+      "name": "Kodiak Gas Services, Inc.",
+      "market_value": 4623826432,
       "weight_pct": null
     },
     {
-      "ticker": "CIGI",
-      "name": "Colliers International Group Inc.",
-      "market_value": 4623362560,
+      "ticker": "GHC",
+      "name": "Graham Holdings Company",
+      "market_value": 4610760704,
+      "weight_pct": null
+    },
+    {
+      "ticker": "RDN",
+      "name": "Radian Group Inc.",
+      "market_value": 4609909760,
       "weight_pct": null
     },
     {
       "ticker": "CACC",
       "name": "Credit Acceptance Corporation",
-      "market_value": 4616297472,
+      "market_value": 4605146112,
       "weight_pct": null
     },
     {
-      "ticker": "CNO",
-      "name": "CNO Financial Group, Inc.",
-      "market_value": 4611315712,
+      "ticker": "ECG",
+      "name": "Everus Construction Group, Inc.",
+      "market_value": 4592710656,
       "weight_pct": null
     },
     {
-      "ticker": "MIR",
-      "name": "Mirion Technologies, Inc.",
-      "market_value": 4715994112,
+      "ticker": "BROS",
+      "name": "Dutch Bros Inc.",
+      "market_value": 4592376832,
       "weight_pct": null
     },
     {
-      "ticker": "SON",
-      "name": "Sonoco Products Company",
-      "market_value": 4607609344,
+      "ticker": "LKQ",
+      "name": "LKQ Corporation",
+      "market_value": 4591121408,
       "weight_pct": null
     },
     {
-      "ticker": "EPR-PG",
-      "name": "EPR Properties",
-      "market_value": null,
+      "ticker": "COGT",
+      "name": "Cogent Biosciences, Inc.",
+      "market_value": 4588233728,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AX",
+      "name": "Axos Financial, Inc.",
+      "market_value": 4584192512,
       "weight_pct": null
     },
     {
       "ticker": "BMI",
       "name": "Badger Meter, Inc.",
-      "market_value": 4591516672,
+      "market_value": 4581081088,
       "weight_pct": null
     },
     {
-      "ticker": "WHD",
-      "name": "Cactus, Inc.",
-      "market_value": 4589921280,
+      "ticker": "CSW",
+      "name": "CSW Industrials, Inc.",
+      "market_value": 4580373504,
       "weight_pct": null
     },
     {
-      "ticker": "NOVT",
-      "name": "Novanta Inc.",
-      "market_value": 4580227072,
+      "ticker": "FND",
+      "name": "Floor & Decor Holdings, Inc.",
+      "market_value": 4567542784,
       "weight_pct": null
     },
     {
-      "ticker": "CE",
-      "name": "Celanese Corporation",
-      "market_value": 4569007104,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HASI",
-      "name": "HA Sustainable Infrastructure Capital, Inc.",
-      "market_value": 4567638528,
+      "ticker": "IONS",
+      "name": "Ionis Pharmaceuticals, Inc.",
+      "market_value": 4566666752,
       "weight_pct": null
     },
     {
@@ -1816,297 +1834,93 @@
       "weight_pct": null
     },
     {
-      "ticker": "ACIW",
-      "name": "ACI Worldwide, Inc.",
-      "market_value": 4559853056,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TEO",
-      "name": "Telecom Argentina S.A.",
-      "market_value": 4557203968,
-      "weight_pct": null
-    },
-    {
       "ticker": "BWIN",
       "name": "The Baldwin Insurance Group, Inc.",
       "market_value": 4556398080,
       "weight_pct": null
     },
     {
-      "ticker": "KRMN",
-      "name": "Karman Holdings Inc.",
-      "market_value": 4555183616,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LFTO",
-      "name": "Liftoff Mobile, Inc.",
-      "market_value": 4554661888,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MRX",
-      "name": "Marex Group Limited",
-      "market_value": 4545070592,
-      "weight_pct": null
-    },
-    {
-      "ticker": "RDN",
-      "name": "Radian Group Inc.",
-      "market_value": 4530254336,
-      "weight_pct": null
-    },
-    {
-      "ticker": "EPR",
+      "ticker": "EPR-PG",
       "name": "EPR Properties",
-      "market_value": 4525563904,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SFM",
-      "name": "Sprouts Farmers Market, Inc.",
-      "market_value": 4523088384,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GRAL",
-      "name": "GRAIL, Inc.",
-      "market_value": 4517799424,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AX",
-      "name": "Axos Financial, Inc.",
-      "market_value": 4509320704,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CRVL",
-      "name": "CorVel Corporation",
-      "market_value": 4501904384,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BC",
-      "name": "Brunswick Corporation",
-      "market_value": 4501839872,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GRFS",
-      "name": "Grifols, S.A.",
-      "market_value": 4478682624,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FHI",
-      "name": "Federated Hermes, Inc.",
-      "market_value": 4474284544,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TAC",
-      "name": "TransAlta Corporation",
-      "market_value": 4472482304,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MGNI",
-      "name": "Magnite, Inc.",
-      "market_value": 4471877632,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PEGA",
-      "name": "Pegasystems Inc.",
-      "market_value": 4468014592,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LAUR",
-      "name": "Laureate Education, Inc.",
-      "market_value": 4460610048,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GFF",
-      "name": "Griffon Corporation",
-      "market_value": 4460419584,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FELE",
-      "name": "Franklin Electric Co., Inc.",
-      "market_value": 4453044224,
-      "weight_pct": null
-    },
-    {
-      "ticker": "COLD",
-      "name": "Americold Realty Trust, Inc.",
-      "market_value": 4472745472,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SNEX",
-      "name": "StoneX Group Inc.",
-      "market_value": 4440771584,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IQMX",
-      "name": "IQM Quantum Computers Oyj",
-      "market_value": 4438623232,
+      "market_value": null,
       "weight_pct": null
     },
     {
       "ticker": "MEOH",
       "name": "Methanex Corporation",
-      "market_value": 4438387712,
-      "weight_pct": null
-    },
-    {
-      "ticker": "EXPO",
-      "name": "Exponent, Inc.",
-      "market_value": 4435692544,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TXR",
-      "name": "Torex Resources Inc.",
-      "market_value": 4429455360,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ITRI",
-      "name": "Itron, Inc.",
-      "market_value": 4422885376,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AIR",
-      "name": "AAR Corp.",
-      "market_value": 4416138240,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DOX",
-      "name": "Amdocs Limited",
-      "market_value": 4415696384,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ALK",
-      "name": "Alaska Air Group, Inc.",
-      "market_value": 4408429568,
+      "market_value": 4530451456,
       "weight_pct": null
     },
     {
       "ticker": "GEO",
       "name": "The GEO Group, Inc.",
-      "market_value": 4406623744,
+      "market_value": 4529029632,
       "weight_pct": null
     },
     {
-      "ticker": "IPAR",
-      "name": "Interparfums, Inc.",
-      "market_value": 4397706752,
+      "ticker": "MTN",
+      "name": "Vail Resorts, Inc.",
+      "market_value": 4526340096,
       "weight_pct": null
     },
     {
-      "ticker": "AQN",
-      "name": "Algonquin Power & Utilities Corp.",
-      "market_value": 4396503552,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LUMN",
-      "name": "Lumen Technologies, Inc.",
-      "market_value": 4392242176,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SKT",
-      "name": "Tanger Inc.",
-      "market_value": 4568753152,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VAC",
-      "name": "Marriott Vacations Worldwide Corporation",
-      "market_value": 4383598592,
+      "ticker": "KBR",
+      "name": "KBR, Inc.",
+      "market_value": 4512179200,
       "weight_pct": null
     },
     {
       "ticker": "GLNG",
       "name": "Golar LNG Limited",
-      "market_value": 4379961344,
+      "market_value": 4501456896,
       "weight_pct": null
     },
     {
-      "ticker": "ROAD",
-      "name": "Construction Partners, Inc.",
-      "market_value": 4373764608,
+      "ticker": "AUB",
+      "name": "Atlantic Union Bankshares Corporation",
+      "market_value": 4491224576,
       "weight_pct": null
     },
     {
-      "ticker": "ATMU",
-      "name": "Atmus Filtration Technologies Inc.",
-      "market_value": 4364743680,
+      "ticker": "EXPO",
+      "name": "Exponent, Inc.",
+      "market_value": 4471832576,
       "weight_pct": null
     },
     {
-      "ticker": "KGS",
-      "name": "Kodiak Gas Services, Inc.",
-      "market_value": 4363286528,
+      "ticker": "HAFN",
+      "name": "Hafnia Limited",
+      "market_value": 4464662016,
       "weight_pct": null
     },
     {
-      "ticker": "ARX",
-      "name": "Accelerant Holdings",
-      "market_value": 4357214720,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PL",
-      "name": "Planet Labs PBC",
-      "market_value": 4350181376,
-      "weight_pct": null
-    },
-    {
-      "ticker": "EBC",
-      "name": "Eastern Bankshares, Inc.",
-      "market_value": 4333914624,
-      "weight_pct": null
-    },
-    {
-      "ticker": "COGT",
-      "name": "Cogent Biosciences, Inc.",
-      "market_value": 4332461568,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AKO-B",
-      "name": "Embotelladora Andina S.A.",
-      "market_value": 4328982528,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HLNE",
-      "name": "Hamilton Lane Incorporated",
-      "market_value": 5237010944,
+      "ticker": "ITRI",
+      "name": "Itron, Inc.",
+      "market_value": 4464114176,
       "weight_pct": null
     },
     {
       "ticker": "PAY",
       "name": "Paymentus Holdings, Inc.",
-      "market_value": 4316784640,
+      "market_value": 4460551168,
       "weight_pct": null
     },
     {
-      "ticker": "WING",
-      "name": "Wingstop Inc.",
-      "market_value": 4297390080,
+      "ticker": "MTRN",
+      "name": "Materion Corporation",
+      "market_value": 4454345728,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GRFS",
+      "name": "Grifols, S.A.",
+      "market_value": 4451456512,
+      "weight_pct": null
+    },
+    {
+      "ticker": "EQPT",
+      "name": "EquipmentShare.com Inc.",
+      "market_value": 4450604032,
       "weight_pct": null
     },
     {
@@ -2118,781 +1932,973 @@
     {
       "ticker": "PLMR",
       "name": "Palomar Holdings, Inc.",
-      "market_value": 4290809344,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HHH",
-      "name": "Howard Hughes Holdings Inc.",
-      "market_value": 4279846144,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MYRG",
-      "name": "MYR Group Inc.",
-      "market_value": 4265248000,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ICUI",
-      "name": "ICU Medical, Inc.",
-      "market_value": 4246464768,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SEI",
-      "name": "Solaris Energy Infrastructure, Inc.",
-      "market_value": 6100508160,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MTRN",
-      "name": "Materion Corporation",
-      "market_value": 4243654656,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OPLN",
-      "name": "OPENLANE, Inc.",
-      "market_value": 4240999168,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AGX",
-      "name": "Argan, Inc.",
-      "market_value": 4235520256,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DFTX",
-      "name": "Definium Therapeutics, Inc.",
-      "market_value": 4230208000,
-      "weight_pct": null
-    },
-    {
-      "ticker": "UFPI",
-      "name": "UFP Industries, Inc.",
-      "market_value": 4222949376,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LBTYB",
-      "name": "Liberty Global Ltd.",
-      "market_value": 4221374720,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HWC",
-      "name": "Hancock Whitney Corporation",
-      "market_value": 4220888576,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HCC",
-      "name": "Warrior Met Coal, Inc.",
-      "market_value": 4206742272,
+      "market_value": 4439639040,
       "weight_pct": null
     },
     {
       "ticker": "PBLS",
       "name": "Parabilis Medicines, Inc.",
-      "market_value": 4198642432,
+      "market_value": 4435379712,
       "weight_pct": null
     },
     {
-      "ticker": "BLLN",
-      "name": "BillionToOne, Inc.",
-      "market_value": 4182688000,
+      "ticker": "EPR",
+      "name": "EPR Properties",
+      "market_value": 4427774976,
       "weight_pct": null
     },
     {
-      "ticker": "MSGE",
-      "name": "Madison Square Garden Entertainment Corp.",
-      "market_value": 4172077824,
+      "ticker": "AQN",
+      "name": "Algonquin Power & Utilities Corp.",
+      "market_value": 4427301888,
       "weight_pct": null
     },
     {
-      "ticker": "BIRK",
-      "name": "Birkenstock Holding plc",
-      "market_value": 4166134272,
+      "ticker": "HCC",
+      "name": "Warrior Met Coal, Inc.",
+      "market_value": 4422174720,
       "weight_pct": null
     },
     {
-      "ticker": "ECG",
-      "name": "Everus Construction Group, Inc.",
-      "market_value": 4159686400,
+      "ticker": "PEGA",
+      "name": "Pegasystems Inc.",
+      "market_value": 4420552704,
       "weight_pct": null
     },
     {
-      "ticker": "MAT",
-      "name": "Mattel, Inc.",
-      "market_value": 4151170048,
+      "ticker": "APLE",
+      "name": "Apple Hospitality REIT, Inc.",
+      "market_value": 4415119360,
       "weight_pct": null
     },
     {
-      "ticker": "KTB",
-      "name": "Kontoor Brands, Inc.",
-      "market_value": 4149965056,
+      "ticker": "SNEX",
+      "name": "StoneX Group Inc.",
+      "market_value": 4413419520,
       "weight_pct": null
     },
     {
-      "ticker": "MCY",
-      "name": "Mercury General Corporation",
-      "market_value": 4143623168,
+      "ticker": "FELE",
+      "name": "Franklin Electric Co., Inc.",
+      "market_value": 4408652800,
       "weight_pct": null
     },
     {
-      "ticker": "MANU",
-      "name": "Manchester",
-      "market_value": 4141518336,
+      "ticker": "BC",
+      "name": "Brunswick Corporation",
+      "market_value": 4401641984,
       "weight_pct": null
     },
     {
-      "ticker": "LION",
-      "name": "Lionsgate Studios Corp.",
-      "market_value": 4125325568,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GNTX",
-      "name": "Gentex Corporation",
-      "market_value": 4118849792,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PVH",
-      "name": "PVH Corp.",
-      "market_value": 4117853696,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SLGN",
-      "name": "Silgan Holdings Inc.",
-      "market_value": 4114200832,
-      "weight_pct": null
-    },
-    {
-      "ticker": "EQPT",
-      "name": "EquipmentShare.com Inc.",
-      "market_value": 4092829952,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TFSL",
-      "name": "TFS Financial Corporation",
-      "market_value": 4079579392,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ARQT",
-      "name": "Arcutis Biotherapeutics, Inc.",
-      "market_value": 4065529344,
-      "weight_pct": null
-    },
-    {
-      "ticker": "GTX",
-      "name": "Garrett Motion Inc.",
-      "market_value": 4053939968,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ENVA",
-      "name": "Enova International, Inc.",
-      "market_value": 4050833408,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MRP",
-      "name": "Millrose Properties, Inc.",
-      "market_value": 4011717632,
-      "weight_pct": null
-    },
-    {
-      "ticker": "NNI",
-      "name": "Nelnet, Inc.",
-      "market_value": 4010519552,
-      "weight_pct": null
-    },
-    {
-      "ticker": "JOYY",
-      "name": "JOYY Inc.",
-      "market_value": 3996094464,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BATRA",
-      "name": "Atlanta Braves Holdings, Inc.",
-      "market_value": 3993778944,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MTH",
-      "name": "Meritage Homes Corporation",
-      "market_value": 3991018752,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BOOT",
-      "name": "Boot Barn Holdings, Inc.",
-      "market_value": 3975202560,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MXL",
-      "name": "MaxLinear, Inc.",
-      "market_value": 3967600128,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BDC",
-      "name": "Belden Inc.",
-      "market_value": 3963960320,
-      "weight_pct": null
-    },
-    {
-      "ticker": "STVN",
-      "name": "Stevanato Group S.p.A.",
-      "market_value": 3960365824,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PIPR",
-      "name": "Piper Sandler Companies",
-      "market_value": 3956989184,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AVNT",
-      "name": "Avient Corporation",
-      "market_value": 3954245632,
-      "weight_pct": null
-    },
-    {
-      "ticker": "KRC",
-      "name": "Kilroy Realty Corporation",
-      "market_value": 3991872512,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CRGY",
-      "name": "Crescent Energy Company",
-      "market_value": 4534159872,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DORM",
-      "name": "Dorman Products, Inc.",
-      "market_value": 3945121536,
-      "weight_pct": null
-    },
-    {
-      "ticker": "STNG",
-      "name": "Scorpio Tankers Inc.",
-      "market_value": 3943798016,
-      "weight_pct": null
-    },
-    {
-      "ticker": "STWD",
-      "name": "Starwood Property Trust, Inc.",
-      "market_value": 4042405888,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MUR",
-      "name": "Murphy Oil Corporation",
-      "market_value": 3934377984,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DOO",
-      "name": "BRP Inc.",
-      "market_value": 3931533312,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AMLX",
-      "name": "Amylyx Pharmaceuticals, Inc.",
-      "market_value": 3921168640,
+      "ticker": "AKO-B",
+      "name": "Embotelladora Andina S.A.",
+      "market_value": 4396820480,
       "weight_pct": null
     },
     {
       "ticker": "MBX",
       "name": "MBX Biosciences, Inc.",
-      "market_value": 3918375936,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MBLY",
-      "name": "Mobileye Global Inc.",
-      "market_value": 3915041280,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SFBS",
-      "name": "ServisFirst Bancshares, Inc.",
-      "market_value": 3894671104,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AVAL",
-      "name": "Grupo Aval Acciones y Valores S.A.",
-      "market_value": 3893929984,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CAAP",
-      "name": "Corporaci\u00f3n Am\u00e9rica Airports S.A.",
-      "market_value": 3892958720,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PLNT",
-      "name": "Planet Fitness, Inc.",
-      "market_value": 3906649856,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SRAD",
-      "name": "Sportradar Group AG",
-      "market_value": 3876966656,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BETA",
-      "name": "BETA Technologies, Inc.",
-      "market_value": 3865143040,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ZIM",
-      "name": "ZIM Integrated Shipping Services Ltd.",
-      "market_value": 3860770304,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FULT",
-      "name": "Fulton Financial Corporation",
-      "market_value": 3855517440,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LBTYA",
-      "name": "Liberty Global Ltd.",
-      "market_value": 3849095936,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CGAU",
-      "name": "Centerra Gold Inc.",
-      "market_value": 3846322176,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DHT",
-      "name": "DHT Holdings, Inc.",
-      "market_value": 3837584896,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SIG",
-      "name": "Signet Jewelers Limited",
-      "market_value": 3819634944,
-      "weight_pct": null
-    },
-    {
-      "ticker": "LBTYK",
-      "name": "Liberty Global Ltd.",
-      "market_value": 3815856640,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OTF",
-      "name": "Blue Owl Technology Finance Corp.",
-      "market_value": 3810993920,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FFIN",
-      "name": "First Financial Bankshares, Inc.",
-      "market_value": 3805216512,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IRTC",
-      "name": "iRhythm Holdings, Inc.",
-      "market_value": 3804901632,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BATRK",
-      "name": "Atlanta Braves Holdings, Inc.",
-      "market_value": 3786092288,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ABG",
-      "name": "Asbury Automotive Group, Inc.",
-      "market_value": 3780155904,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HESM",
-      "name": "Hess Midstream LP",
-      "market_value": 6061643776,
+      "market_value": 4396713472,
       "weight_pct": null
     },
     {
       "ticker": "EXTR",
       "name": "Extreme Networks, Inc.",
-      "market_value": 3746811904,
+      "market_value": 4392271360,
       "weight_pct": null
     },
     {
-      "ticker": "MDU",
-      "name": "MDU Resources Group, Inc.",
-      "market_value": 3741039872,
+      "ticker": "AIR",
+      "name": "AAR Corp.",
+      "market_value": 4379963392,
       "weight_pct": null
     },
     {
-      "ticker": "UCB",
-      "name": "United Community Banks, Inc.",
-      "market_value": 3733707776,
+      "ticker": "AMLX",
+      "name": "Amylyx Pharmaceuticals, Inc.",
+      "market_value": 4374995456,
       "weight_pct": null
     },
     {
-      "ticker": "JOBY",
-      "name": "Joby Aviation, Inc.",
-      "market_value": 3731077120,
+      "ticker": "SFM",
+      "name": "Sprouts Farmers Market, Inc.",
+      "market_value": 4374593536,
       "weight_pct": null
     },
     {
-      "ticker": "CWEN",
-      "name": "Clearway Energy, Inc.",
-      "market_value": 3730977024,
+      "ticker": "FHI",
+      "name": "Federated Hermes, Inc.",
+      "market_value": 4372260352,
       "weight_pct": null
     },
     {
-      "ticker": "NP",
-      "name": "Neptune Insurance Holdings Inc.",
-      "market_value": 3725617664,
+      "ticker": "ARX",
+      "name": "Accelerant Holdings",
+      "market_value": 4359388672,
       "weight_pct": null
     },
     {
-      "ticker": "CVSA",
-      "name": "Covista Inc.",
-      "market_value": 3723256576,
+      "ticker": "ACIW",
+      "name": "ACI Worldwide, Inc.",
+      "market_value": 4352450560,
       "weight_pct": null
     },
     {
-      "ticker": "NVST",
-      "name": "Envista Holdings Corporation",
-      "market_value": 3723209472,
+      "ticker": "COLD",
+      "name": "Americold Realty Trust, Inc.",
+      "market_value": 4346510336,
       "weight_pct": null
     },
     {
-      "ticker": "LAZ",
-      "name": "Lazard, Inc.",
-      "market_value": 3713067520,
+      "ticker": "BIRK",
+      "name": "Birkenstock Holding plc",
+      "market_value": 4316399104,
       "weight_pct": null
     },
     {
-      "ticker": "PSUS",
-      "name": "Pershing Square USA, Ltd.",
-      "market_value": 3711000064,
+      "ticker": "CNK",
+      "name": "Cinemark Holdings, Inc.",
+      "market_value": 4314581504,
       "weight_pct": null
     },
     {
-      "ticker": "BANF",
-      "name": "BancFirst Corporation",
-      "market_value": 3708807168,
+      "ticker": "GRAL",
+      "name": "GRAIL, Inc.",
+      "market_value": 4309907456,
       "weight_pct": null
     },
     {
-      "ticker": "TARS",
-      "name": "Tarsus Pharmaceuticals, Inc.",
-      "market_value": 3701860864,
+      "ticker": "HHH",
+      "name": "Howard Hughes Holdings Inc.",
+      "market_value": 4304926720,
       "weight_pct": null
     },
     {
-      "ticker": "AVPT",
-      "name": "AvePoint, Inc.",
-      "market_value": 3699450624,
+      "ticker": "CRVL",
+      "name": "CorVel Corporation",
+      "market_value": 4302536192,
       "weight_pct": null
     },
     {
-      "ticker": "AZZ",
-      "name": "AZZ Inc.",
-      "market_value": 3696959488,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CNR",
-      "name": "Core Natural Resources, Inc.",
-      "market_value": 3668296704,
-      "weight_pct": null
-    },
-    {
-      "ticker": "OGN",
-      "name": "Organon & Co.",
-      "market_value": 3660944896,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TDS",
-      "name": "Telephone and Data Systems, Inc.",
-      "market_value": 3659506432,
-      "weight_pct": null
-    },
-    {
-      "ticker": "CATY",
-      "name": "Cathay General Bancorp",
-      "market_value": 3658647040,
-      "weight_pct": null
-    },
-    {
-      "ticker": "NATL",
-      "name": "NCR Atleos Corporation",
-      "market_value": 3658545152,
-      "weight_pct": null
-    },
-    {
-      "ticker": "AWR",
-      "name": "American States Water Company",
-      "market_value": 3654820864,
-      "weight_pct": null
-    },
-    {
-      "ticker": "TRMD",
-      "name": "TORM plc",
-      "market_value": 3651591936,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DNP",
-      "name": "DNP Select Income Fund Inc.",
-      "market_value": 3648679936,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DNLI",
-      "name": "Denali Therapeutics Inc.",
-      "market_value": 3648212736,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FIGS",
-      "name": "FIGS, Inc.",
-      "market_value": 3646975488,
-      "weight_pct": null
-    },
-    {
-      "ticker": "KFY",
-      "name": "Korn Ferry",
-      "market_value": 3640948736,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BRC",
-      "name": "Brady Corporation",
-      "market_value": 3639349504,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FLG",
-      "name": "Flagstar Bank, National Association",
-      "market_value": 3635804928,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HNI",
-      "name": "HNI Corporation",
-      "market_value": 3635347968,
-      "weight_pct": null
-    },
-    {
-      "ticker": "JOE",
-      "name": "The St. Joe Company",
-      "market_value": 3621547264,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MIAX",
-      "name": "Miami International Holdings, Inc.",
-      "market_value": 3617055744,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ELVN",
-      "name": "Enliven Therapeutics, Inc.",
-      "market_value": 3615729152,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SKE",
-      "name": "Skeena Resources Limited",
-      "market_value": 3608496896,
-      "weight_pct": null
-    },
-    {
-      "ticker": "VSH",
-      "name": "Vishay Intertechnology, Inc.",
-      "market_value": 3607602944,
-      "weight_pct": null
-    },
-    {
-      "ticker": "HTFL",
-      "name": "Heartflow, Inc.",
-      "market_value": 3603389952,
-      "weight_pct": null
-    },
-    {
-      "ticker": "QTWO",
-      "name": "Q2 Holdings, Inc.",
-      "market_value": 3594450176,
-      "weight_pct": null
-    },
-    {
-      "ticker": "WSFS",
-      "name": "WSFS Financial Corporation",
-      "market_value": 3586554112,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FA",
-      "name": "First Advantage Corporation",
-      "market_value": 3580421120,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ASO",
-      "name": "Academy Sports and Outdoors, Inc.",
-      "market_value": 3579977472,
-      "weight_pct": null
-    },
-    {
-      "ticker": "PTRN",
-      "name": "Pattern Group Inc.",
-      "market_value": 3571121152,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DLO",
-      "name": "DLocal Limited",
-      "market_value": 3569415680,
-      "weight_pct": null
-    },
-    {
-      "ticker": "SLG",
-      "name": "SL Green Realty Corp.",
-      "market_value": 3856285696,
-      "weight_pct": null
-    },
-    {
-      "ticker": "FRVO",
-      "name": "Fervo Energy Company",
-      "market_value": 3560901632,
-      "weight_pct": null
-    },
-    {
-      "ticker": "DIOD",
-      "name": "Diodes Incorporated",
-      "market_value": 3558682880,
-      "weight_pct": null
-    },
-    {
-      "ticker": "STEP",
-      "name": "StepStone Group Inc.",
-      "market_value": 5494173184,
+      "ticker": "SON",
+      "name": "Sonoco Products Company",
+      "market_value": 4299117056,
       "weight_pct": null
     },
     {
       "ticker": "OKLO",
       "name": "Oklo Inc.",
-      "market_value": 3540600320,
+      "market_value": 4274889216,
       "weight_pct": null
     },
     {
-      "ticker": "MWA",
-      "name": "Mueller Water Products, Inc.",
-      "market_value": 3539817984,
+      "ticker": "ICUI",
+      "name": "ICU Medical, Inc.",
+      "market_value": 4261971200,
       "weight_pct": null
     },
     {
-      "ticker": "KD",
-      "name": "Kyndryl Holdings, Inc.",
-      "market_value": 3537529600,
+      "ticker": "VAC",
+      "name": "Marriott Vacations Worldwide Corporation",
+      "market_value": 4259002112,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WING",
+      "name": "Wingstop Inc.",
+      "market_value": 4256269312,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BOOT",
+      "name": "Boot Barn Holdings, Inc.",
+      "market_value": 4253314304,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GFF",
+      "name": "Griffon Corporation",
+      "market_value": 4247676416,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ATMU",
+      "name": "Atmus Filtration Technologies Inc.",
+      "market_value": 4241312768,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ROAD",
+      "name": "Construction Partners, Inc.",
+      "market_value": 4226708736,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SKT",
+      "name": "Tanger Inc.",
+      "market_value": 4395422208,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OPLN",
+      "name": "OPENLANE, Inc.",
+      "market_value": 4222786816,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HLNE",
+      "name": "Hamilton Lane Incorporated",
+      "market_value": 5102502912,
       "weight_pct": null
     },
     {
       "ticker": "GLXY",
       "name": "Galaxy Digital",
-      "market_value": 3529492992,
+      "market_value": 4196818176,
+      "weight_pct": null
+    },
+    {
+      "ticker": "IPAR",
+      "name": "Interparfums, Inc.",
+      "market_value": 4194011392,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ARQT",
+      "name": "Arcutis Biotherapeutics, Inc.",
+      "market_value": 4184397056,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TXR",
+      "name": "Torex Resources Inc.",
+      "market_value": 4171855872,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ALK",
+      "name": "Alaska Air Group, Inc.",
+      "market_value": 4167088128,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CRGY",
+      "name": "Crescent Energy Company",
+      "market_value": 4776887808,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ENVA",
+      "name": "Enova International, Inc.",
+      "market_value": 4132774912,
+      "weight_pct": null
+    },
+    {
+      "ticker": "EBC",
+      "name": "Eastern Bankshares, Inc.",
+      "market_value": 4127323904,
+      "weight_pct": null
+    },
+    {
+      "ticker": "VSH",
+      "name": "Vishay Intertechnology, Inc.",
+      "market_value": 4086162432,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NP",
+      "name": "Neptune Insurance Holdings Inc.",
+      "market_value": 4083453184,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MCY",
+      "name": "Mercury General Corporation",
+      "market_value": 4082695680,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MBLY",
+      "name": "Mobileye Global Inc.",
+      "market_value": 4080825088,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PVH",
+      "name": "PVH Corp.",
+      "market_value": 4079397632,
+      "weight_pct": null
+    },
+    {
+      "ticker": "STNG",
+      "name": "Scorpio Tankers Inc.",
+      "market_value": 4053617664,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AVPT",
+      "name": "AvePoint, Inc.",
+      "market_value": 4052379392,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BDC",
+      "name": "Belden Inc.",
+      "market_value": 4046852608,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GNTX",
+      "name": "Gentex Corporation",
+      "market_value": 4036719104,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HWC",
+      "name": "Hancock Whitney Corporation",
+      "market_value": 4033467904,
+      "weight_pct": null
+    },
+    {
+      "ticker": "STVN",
+      "name": "Stevanato Group S.p.A.",
+      "market_value": 4031379200,
+      "weight_pct": null
+    },
+    {
+      "ticker": "IBRX",
+      "name": "ImmunityBio, Inc.",
+      "market_value": 4010624256,
       "weight_pct": null
     },
     {
       "ticker": "PTEN",
       "name": "Patterson-UTI Energy, Inc.",
-      "market_value": 3524800512,
+      "market_value": 4006662400,
       "weight_pct": null
     },
     {
-      "ticker": "COLM",
-      "name": "Columbia Sportswear Company",
-      "market_value": 3522771712,
+      "ticker": "MAT",
+      "name": "Mattel, Inc.",
+      "market_value": 4002710016,
       "weight_pct": null
     },
     {
-      "ticker": "DYN",
-      "name": "Dyne Therapeutics, Inc.",
-      "market_value": 3519127296,
+      "ticker": "MUR",
+      "name": "Murphy Oil Corporation",
+      "market_value": 3985995008,
       "weight_pct": null
     },
     {
-      "ticker": "CRC",
-      "name": "California Resources Corporation",
-      "market_value": 3516907264,
+      "ticker": "DHT",
+      "name": "DHT Holdings, Inc.",
+      "market_value": 3980113408,
       "weight_pct": null
     },
     {
-      "ticker": "BNL",
-      "name": "Broadstone Net Lease, Inc.",
-      "market_value": 3665126400,
+      "ticker": "BATRA",
+      "name": "Atlanta Braves Holdings, Inc.",
+      "market_value": 3969269504,
       "weight_pct": null
     },
     {
-      "ticker": "CURB",
-      "name": "Curbline Properties Corp.",
-      "market_value": 3510373376,
+      "ticker": "KTB",
+      "name": "Kontoor Brands, Inc.",
+      "market_value": 3962646016,
       "weight_pct": null
     },
     {
-      "ticker": "CDP",
-      "name": "COPT Defense Properties",
-      "market_value": 3570582528,
+      "ticker": "ZIM",
+      "name": "ZIM Integrated Shipping Services Ltd.",
+      "market_value": 3962115584,
       "weight_pct": null
     },
     {
-      "ticker": "AKO-A",
-      "name": "Embotelladora Andina S.A.",
-      "market_value": 3495401216,
+      "ticker": "QBTS",
+      "name": "D-Wave Quantum Inc.",
+      "market_value": 3960256512,
+      "weight_pct": null
+    },
+    {
+      "ticker": "IRTC",
+      "name": "iRhythm Holdings, Inc.",
+      "market_value": 3958200320,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CAAP",
+      "name": "Corporaci\u00f3n Am\u00e9rica Airports S.A.",
+      "market_value": 3955036928,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CVSA",
+      "name": "Covista Inc.",
+      "market_value": 3953382912,
+      "weight_pct": null
+    },
+    {
+      "ticker": "STWD",
+      "name": "Starwood Property Trust, Inc.",
+      "market_value": 4057350144,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LBTYA",
+      "name": "Liberty Global Ltd.",
+      "market_value": 3948813568,
+      "weight_pct": null
+    },
+    {
+      "ticker": "JOYY",
+      "name": "JOYY Inc.",
+      "market_value": 3945637632,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CWEN",
+      "name": "Clearway Energy, Inc.",
+      "market_value": 3933339136,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SLGN",
+      "name": "Silgan Holdings Inc.",
+      "market_value": 3931371008,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TFSL",
+      "name": "TFS Financial Corporation",
+      "market_value": 3930976256,
+      "weight_pct": null
+    },
+    {
+      "ticker": "GTX",
+      "name": "Garrett Motion Inc.",
+      "market_value": 3930254336,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AVAL",
+      "name": "Grupo Aval Acciones y Valores S.A.",
+      "market_value": 3917673472,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PLNT",
+      "name": "Planet Fitness, Inc.",
+      "market_value": 3921563648,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DIOD",
+      "name": "Diodes Incorporated",
+      "market_value": 3892751872,
+      "weight_pct": null
+    },
+    {
+      "ticker": "KRC",
+      "name": "Kilroy Realty Corporation",
+      "market_value": 3926104576,
+      "weight_pct": null
+    },
+    {
+      "ticker": "UFPI",
+      "name": "UFP Industries, Inc.",
+      "market_value": 3880090880,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NNI",
+      "name": "Nelnet, Inc.",
+      "market_value": 3879741696,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MANU",
+      "name": "Manchester",
+      "market_value": 3874156544,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PIPR",
+      "name": "Piper Sandler Companies",
+      "market_value": 3866322688,
+      "weight_pct": null
+    },
+    {
+      "ticker": "XE",
+      "name": "X-Energy, Inc.",
+      "market_value": 3864541696,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SRAD",
+      "name": "Sportradar Group AG",
+      "market_value": 3862169088,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CORZ",
+      "name": "Core Scientific, Inc.",
+      "market_value": 3853944832,
+      "weight_pct": null
+    },
+    {
+      "ticker": "OTF",
+      "name": "Blue Owl Technology Finance Corp.",
+      "market_value": 3847202816,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LBTYK",
+      "name": "Liberty Global Ltd.",
+      "market_value": 3845772032,
+      "weight_pct": null
+    },
+    {
+      "ticker": "JOBY",
+      "name": "Joby Aviation, Inc.",
+      "market_value": 3842907648,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MIAX",
+      "name": "Miami International Holdings, Inc.",
+      "market_value": 3837180672,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ABCL",
+      "name": "AbCellera Biologics Inc.",
+      "market_value": 3823062272,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TARS",
+      "name": "Tarsus Pharmaceuticals, Inc.",
+      "market_value": 3815756544,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DOO",
+      "name": "BRP Inc.",
+      "market_value": 3813818624,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HESM",
+      "name": "Hess Midstream LP",
+      "market_value": 6123497472,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PRIM",
+      "name": "Primoris Services Corporation",
+      "market_value": 3812007936,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TRMD",
+      "name": "TORM plc",
+      "market_value": 3809495296,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BMA",
+      "name": "Banco Macro S.A.",
+      "market_value": 3806287104,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CNR",
+      "name": "Core Natural Resources, Inc.",
+      "market_value": 3799289600,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ELVN",
+      "name": "Enliven Therapeutics, Inc.",
+      "market_value": 3797508864,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AZZ",
+      "name": "AZZ Inc.",
+      "market_value": 3790318592,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FIGS",
+      "name": "FIGS, Inc.",
+      "market_value": 3789539328,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SFBS",
+      "name": "ServisFirst Bancshares, Inc.",
+      "market_value": 3788612096,
+      "weight_pct": null
+    },
+    {
+      "ticker": "KD",
+      "name": "Kyndryl Holdings, Inc.",
+      "market_value": 3788031744,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MDU",
+      "name": "MDU Resources Group, Inc.",
+      "market_value": 3781586944,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LEGN",
+      "name": "Legend Biotech Corporation",
+      "market_value": 3777546752,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FLG",
+      "name": "Flagstar Bank, National Association",
+      "market_value": 3767219712,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FULT",
+      "name": "Fulton Financial Corporation",
+      "market_value": 3764665600,
+      "weight_pct": null
+    },
+    {
+      "ticker": "XERS",
+      "name": "Xeris Biopharma Holdings, Inc.",
+      "market_value": 3763620608,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TDS",
+      "name": "Telephone and Data Systems, Inc.",
+      "market_value": 3762191104,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PAM",
+      "name": "Pampa Energ\u00eda S.A.",
+      "market_value": 3748511744,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AVNT",
+      "name": "Avient Corporation",
+      "market_value": 3747817472,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LION",
+      "name": "Lionsgate Studios Corp.",
+      "market_value": 3741089536,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MSGE",
+      "name": "Madison Square Garden Entertainment Corp.",
+      "market_value": 3735283200,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NVST",
+      "name": "Envista Holdings Corporation",
+      "market_value": 3734433792,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BATRK",
+      "name": "Atlanta Braves Holdings, Inc.",
+      "market_value": 3717078272,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DNP",
+      "name": "DNP Select Income Fund Inc.",
+      "market_value": 3713494528,
+      "weight_pct": null
+    },
+    {
+      "ticker": "APLD",
+      "name": "Applied Digital Corporation",
+      "market_value": 3710290176,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DORM",
+      "name": "Dorman Products, Inc.",
+      "market_value": 3707989760,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MRP",
+      "name": "Millrose Properties, Inc.",
+      "market_value": 3696226816,
+      "weight_pct": null
+    },
+    {
+      "ticker": "NATL",
+      "name": "NCR Atleos Corporation",
+      "market_value": 3693297152,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BETA",
+      "name": "BETA Technologies, Inc.",
+      "market_value": 3691270144,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DLO",
+      "name": "DLocal Limited",
+      "market_value": 3682571008,
+      "weight_pct": null
+    },
+    {
+      "ticker": "KFY",
+      "name": "Korn Ferry",
+      "market_value": 3682440704,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SIG",
+      "name": "Signet Jewelers Limited",
+      "market_value": 3680435456,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BLSH",
+      "name": "Bullish",
+      "market_value": 3671406336,
+      "weight_pct": null
+    },
+    {
+      "ticker": "QTWO",
+      "name": "Q2 Holdings, Inc.",
+      "market_value": 3671059200,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PSUS",
+      "name": "Pershing Square USA, Ltd.",
+      "market_value": 3670999808,
       "weight_pct": null
     },
     {
       "ticker": "RHI",
       "name": "Robert Half Inc.",
-      "market_value": 3494240256,
+      "market_value": 3670282752,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BRC",
+      "name": "Brady Corporation",
+      "market_value": 3666941696,
+      "weight_pct": null
+    },
+    {
+      "ticker": "PTRN",
+      "name": "Pattern Group Inc.",
+      "market_value": 3664772608,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LAZ",
+      "name": "Lazard, Inc.",
+      "market_value": 3662630144,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HTFL",
+      "name": "Heartflow, Inc.",
+      "market_value": 3657001472,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ASO",
+      "name": "Academy Sports and Outdoors, Inc.",
+      "market_value": 3646745600,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AKO-A",
+      "name": "Embotelladora Andina S.A.",
+      "market_value": 3642718976,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ABG",
+      "name": "Asbury Automotive Group, Inc.",
+      "market_value": 3635801344,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CGAU",
+      "name": "Centerra Gold Inc.",
+      "market_value": 3625536000,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FA",
+      "name": "First Advantage Corporation",
+      "market_value": 3623413504,
+      "weight_pct": null
+    },
+    {
+      "ticker": "FFIN",
+      "name": "First Financial Bankshares, Inc.",
+      "market_value": 3611949312,
+      "weight_pct": null
+    },
+    {
+      "ticker": "IRT",
+      "name": "Independence Realty Trust, Inc.",
+      "market_value": 3699714048,
+      "weight_pct": null
+    },
+    {
+      "ticker": "MTH",
+      "name": "Meritage Homes Corporation",
+      "market_value": 3602546688,
+      "weight_pct": null
+    },
+    {
+      "ticker": "COCO",
+      "name": "The Vita Coco Company, Inc.",
+      "market_value": 3593881856,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DNLI",
+      "name": "Denali Therapeutics Inc.",
+      "market_value": 3588905216,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SKE",
+      "name": "Skeena Resources Limited",
+      "market_value": 3588393984,
+      "weight_pct": null
+    },
+    {
+      "ticker": "UCB",
+      "name": "United Community Banks, Inc.",
+      "market_value": 3581824256,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CIFR",
+      "name": "Cipher Digital Inc.",
+      "market_value": 3577902592,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CURB",
+      "name": "Curbline Properties Corp.",
+      "market_value": 3569871104,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SLG",
+      "name": "SL Green Realty Corp.",
+      "market_value": 3850908416,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TKC",
+      "name": "Turkcell Iletisim Hizmetleri A.S.",
+      "market_value": 3551954176,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CATY",
+      "name": "Cathay General Bancorp",
+      "market_value": 3546265344,
+      "weight_pct": null
+    },
+    {
+      "ticker": "SGRY",
+      "name": "Surgery Partners, Inc.",
+      "market_value": 3545572352,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HNI",
+      "name": "HNI Corporation",
+      "market_value": 3539947264,
+      "weight_pct": null
+    },
+    {
+      "ticker": "ATEN",
+      "name": "A10 Networks, Inc.",
+      "market_value": 3534012160,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BWLP",
+      "name": "BW LPG Limited",
+      "market_value": 3530679808,
       "weight_pct": null
     },
     {
       "ticker": "TDW",
       "name": "Tidewater Inc.",
-      "market_value": 3488929536,
+      "market_value": 3526674432,
       "weight_pct": null
     },
     {
-      "ticker": "THO",
-      "name": "THOR Industries, Inc.",
-      "market_value": 3485206528,
+      "ticker": "DYN",
+      "name": "Dyne Therapeutics, Inc.",
+      "market_value": 3524748544,
+      "weight_pct": null
+    },
+    {
+      "ticker": "CDP",
+      "name": "COPT Defense Properties",
+      "market_value": 3587960320,
+      "weight_pct": null
+    },
+    {
+      "ticker": "UNF",
+      "name": "UniFirst Corporation",
+      "market_value": 3510805504,
+      "weight_pct": null
+    },
+    {
+      "ticker": "AWR",
+      "name": "American States Water Company",
+      "market_value": 3509341440,
+      "weight_pct": null
+    },
+    {
+      "ticker": "TGS",
+      "name": "Transportadora de Gas del Sur S.A.",
+      "market_value": 3498833152,
+      "weight_pct": null
+    },
+    {
+      "ticker": "LRN",
+      "name": "Stride, Inc.",
+      "market_value": 3498464256,
+      "weight_pct": null
+    },
+    {
+      "ticker": "BNL",
+      "name": "Broadstone Net Lease, Inc.",
+      "market_value": 3633081600,
+      "weight_pct": null
+    },
+    {
+      "ticker": "JOE",
+      "name": "The St. Joe Company",
+      "market_value": 3481365760,
       "weight_pct": null
     },
     {
@@ -2902,105 +2908,99 @@
       "weight_pct": null
     },
     {
-      "ticker": "GEF",
-      "name": "Greif, Inc.",
-      "market_value": 3480174080,
+      "ticker": "VIA",
+      "name": "Via Transportation, Inc.",
+      "market_value": 3452967424,
       "weight_pct": null
     },
     {
-      "ticker": "CORZ",
-      "name": "Core Scientific, Inc.",
-      "market_value": 3476928512,
+      "ticker": "CRC",
+      "name": "California Resources Corporation",
+      "market_value": 3448052224,
+      "weight_pct": null
+    },
+    {
+      "ticker": "KEN",
+      "name": "Kenon Holdings Ltd.",
+      "market_value": 3444364800,
+      "weight_pct": null
+    },
+    {
+      "ticker": "HP",
+      "name": "Helmerich & Payne, Inc.",
+      "market_value": 3442873088,
+      "weight_pct": null
+    },
+    {
+      "ticker": "WSFS",
+      "name": "WSFS Financial Corporation",
+      "market_value": 3439576576,
       "weight_pct": null
     },
     {
       "ticker": "HG",
       "name": "Hamilton Insurance Group, Ltd.",
-      "market_value": 3473838336,
+      "market_value": 3433467648,
       "weight_pct": null
     },
     {
-      "ticker": "UNF",
-      "name": "UniFirst Corporation",
-      "market_value": 3472459776,
+      "ticker": "MWA",
+      "name": "Mueller Water Products, Inc.",
+      "market_value": 3432503552,
       "weight_pct": null
     },
     {
-      "ticker": "CBT",
-      "name": "Cabot Corporation",
-      "market_value": 3455618048,
+      "ticker": "FSLY",
+      "name": "Fastly, Inc.",
+      "market_value": 3412603904,
+      "weight_pct": null
+    },
+    {
+      "ticker": "DK",
+      "name": "Delek US Holdings, Inc.",
+      "market_value": 3408940032,
       "weight_pct": null
     },
     {
       "ticker": "PRVA",
       "name": "Privia Health Group, Inc.",
-      "market_value": 3449743872,
-      "weight_pct": null
-    },
-    {
-      "ticker": "IRT",
-      "name": "Independence Realty Trust, Inc.",
-      "market_value": 3535282176,
-      "weight_pct": null
-    },
-    {
-      "ticker": "MC",
-      "name": "Moelis & Company",
-      "market_value": 3440746496,
-      "weight_pct": null
-    },
-    {
-      "ticker": "BMA",
-      "name": "Banco Macro S.A.",
-      "market_value": 3438930944,
-      "weight_pct": null
-    },
-    {
-      "ticker": "ABCL",
-      "name": "AbCellera Biologics Inc.",
-      "market_value": 3436020224,
-      "weight_pct": null
-    },
-    {
-      "ticker": "WK",
-      "name": "Workiva Inc.",
-      "market_value": 3431482880,
+      "market_value": 3405024768,
       "weight_pct": null
     },
     {
       "ticker": "CVBF",
       "name": "CVB Financial Corp.",
-      "market_value": 3425974016,
+      "market_value": 3391068928,
       "weight_pct": null
     },
     {
-      "ticker": "PK",
-      "name": "Park Hotels & Resorts Inc.",
-      "market_value": 3409125632,
+      "ticker": "AXS-PE",
+      "name": "AXIS Capital Holdings Limited",
+      "market_value": null,
       "weight_pct": null
     },
     {
-      "ticker": "HAYW",
-      "name": "Hayward Holdings, Inc.",
-      "market_value": 3390507520,
+      "ticker": "COLM",
+      "name": "Columbia Sportswear Company",
+      "market_value": 3382243584,
       "weight_pct": null
     },
     {
-      "ticker": "OLED",
-      "name": "Universal Display Corporation",
-      "market_value": 3388491776,
+      "ticker": "LMND",
+      "name": "Lemonade, Inc.",
+      "market_value": 3380222464,
       "weight_pct": null
     },
     {
-      "ticker": "PAM",
-      "name": "Pampa Energ\u00eda S.A.",
-      "market_value": 3386150144,
+      "ticker": "STEP",
+      "name": "StepStone Group Inc.",
+      "market_value": 5222681088,
       "weight_pct": null
     },
     {
-      "ticker": "LRN",
-      "name": "Stride, Inc.",
-      "market_value": 3382830080,
+      "ticker": "BANF",
+      "name": "BancFirst Corporation",
+      "market_value": 3372223488,
       "weight_pct": null
     }
   ]

@@ -4,7 +4,7 @@
     {
       "attempt": "screen offset=0 size=250",
       "returned": 250,
-      "total_reported": 1956,
+      "total_reported": 1943,
       "sample_keys": [
         "ask",
         "askSize",
@@ -22,8 +22,6 @@
         "dividendDate",
         "dividendRate",
         "dividendYield",
-        "earningsCallTimestampEnd",
-        "earningsCallTimestampStart",
         "earningsTimestamp",
         "earningsTimestampEnd",
         "earningsTimestampStart",
@@ -102,7 +100,7 @@
     {
       "attempt": "screen offset=250 size=250",
       "returned": 250,
-      "total_reported": 1956,
+      "total_reported": 1943,
       "sample_keys": [
         "ask",
         "askSize",
@@ -117,10 +115,7 @@
         "currency",
         "customPriceAlertConfidence",
         "displayName",
-        "dividendDate",
         "dividendYield",
-        "earningsCallTimestampEnd",
-        "earningsCallTimestampStart",
         "earningsTimestamp",
         "earningsTimestampEnd",
         "earningsTimestampStart",
@@ -153,6 +148,7 @@
         "gmtOffSetMilliseconds",
         "hasPrePostMarketData",
         "impliedSharesOutstanding",
+        "ipoExpectedDate",
         "isCMEFuture",
         "isEarningsDateEstimate",
         "language",
@@ -188,6 +184,7 @@
         "tradeable",
         "trailingAnnualDividendRate",
         "trailingAnnualDividendYield",
+        "trailingPE",
         "triggerable",
         "twoHundredDayAverage",
         "twoHundredDayAverageChange",
@@ -199,7 +196,7 @@
       "attempt": "field extraction",
       "quotes_seen": 500,
       "holdings_built": 500,
-      "missing_market_cap": 13
+      "missing_market_cap": 14
     }
   ]
 }
